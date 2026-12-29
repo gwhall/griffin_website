@@ -19,6 +19,7 @@
  ****************************************************************/
 
 var EVENTS_SHEET = 'Events';
+var MESSAGES_SHEET = 'Messages'; // Get in Touch form; tab is created automatically
 var DEFAULT_CAPACITY = 20;
 
 /* --- Confirmation email (sent via Resend when someone RSVPs) ---
@@ -50,6 +51,8 @@ function doPost(e) {
   var data;
   try { data = JSON.parse(e.postData.contents); }
   catch (err) { return json_({ ok: false, error: 'bad_request' }); }
+
+  if (data.action === 'contact') return handleContact_(data);
 
   var name = trim_(data.name);
   var email = trim_(data.email);
@@ -85,6 +88,61 @@ function doPost(e) {
   try { sendConfirmationEmail_(ev, name, email); } catch (mailErr) {}
 
   return json_({ ok: true, count: count + 1, capacity: ev.capacity });
+}
+
+/* ---------- Get in Touch form ---------- */
+
+function handleContact_(data) {
+  if (trim_(data.website)) return json_({ ok: true }); // spam trap filled in: drop quietly
+
+  var name = trim_(data.name).replace(/\s+/g, ' ').slice(0, 200);
+  var email = trim_(data.email).slice(0, 200);
+  var message = trim_(data.message).slice(0, 5000);
+  if (!name || !email || !message) return json_({ ok: false, error: 'missing_fields' });
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json_({ ok: false, error: 'bad_email' });
+
+  var stamp = Utilities.formatDate(new Date(), tz_(), 'yyyy-MM-dd HH:mm:ss');
+  getOrCreateMessagesSheet_().appendRow([stamp, asText_(name), asText_(email), asText_(message)]);
+
+  // The message is already saved, so an email hiccup shouldn't fail the form.
+  try { sendContactEmail_(name, email, message); } catch (mailErr) {}
+
+  return json_({ ok: true });
+}
+
+function getOrCreateMessagesSheet_() {
+  var ss = SpreadsheetApp.getActive();
+  var sh = ss.getSheetByName(MESSAGES_SHEET);
+  if (!sh) {
+    sh = ss.insertSheet(MESSAGES_SHEET);
+    sh.appendRow(['Timestamp', 'Full Name', 'Email', 'Message']);
+    sh.getRange(1, 1, 1, 4).setFontWeight('bold');
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+
+// Stop visitor text like "=IMPORTXML(...)" from running as a formula in the Sheet.
+function asText_(s) { return /^[=+\-@]/.test(s) ? "'" + s : s; }
+
+// Notify Griffin; hitting Reply answers the visitor directly.
+function sendContactEmail_(name, email, message) {
+  var key = PropertiesService.getScriptProperties().getProperty('RESEND_API_KEY');
+  if (!key) return; // not configured: the message is still in the Messages tab
+
+  UrlFetchApp.fetch('https://api.resend.com/emails', {
+    method: 'post',
+    contentType: 'application/json',
+    headers: { Authorization: 'Bearer ' + key },
+    payload: JSON.stringify({
+      from: FROM_EMAIL,
+      to: [REPLY_TO],
+      reply_to: email,
+      subject: 'Website message from ' + name,
+      text: 'From: ' + name + ' <' + email + '>\n\n' + message
+    }),
+    muteHttpExceptions: true
+  });
 }
 
 /* ---------- Events tab reading ---------- */

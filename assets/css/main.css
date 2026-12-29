@@ -111,13 +111,6 @@ a:hover { color: var(--brown); }
   margin: 22px 0 0;
   max-width: 560px;
 }
-.hero-words {
-  margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px 14px;
-  font-family: var(--serif); font-style: italic; color: var(--brown);
-}
-.hero-words span { display: inline-flex; align-items: center; gap: 14px; }
-.hero-words span::after { content: '·'; color: var(--caramel); }
-.hero-words span:last-child::after { content: ''; }
 
 /* ---------------- Buttons ---------------- */
 .btn {
@@ -210,13 +203,19 @@ a:hover { color: var(--brown); }
 .form-lead { color: var(--muted); margin: 0 0 22px; font-size: 0.98rem; }
 .field { margin-bottom: 18px; }
 .field label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--brown); margin-bottom: 7px; }
-.field input {
+.field input, .field textarea {
   width: 100%; font-family: var(--sans); font-size: 1rem; color: var(--ink);
   background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 13px 15px;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
-.field input:focus { outline: none; border-color: var(--caramel); box-shadow: 0 0 0 3px rgba(166, 118, 75, 0.18); }
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--caramel); box-shadow: 0 0 0 3px rgba(166, 118, 75, 0.18); }
 .field input::placeholder { color: #b0a390; }
+.field textarea { display: block; resize: vertical; min-height: 110px; line-height: 1.5; }
+
+/* Get in Touch (home) */
+.contact-section { padding-top: 0; }
+.contact-card { max-width: 520px; margin: 0 auto; }
+.contact-card form h2 { margin-bottom: 20px; }
 
 .rsvp-submit { width: 100%; justify-content: center; margin-top: 6px; }
 .form-status { min-height: 1.2em; font-size: 0.92rem; font-weight: 500; margin: 12px 0 0; }

@@ -4,11 +4,12 @@ A clean, warm‑editorial site whose one job is to turn visitors into **RSVPs**.
 everything from a single **Google Sheet**; the site reads events from it and files each RSVP into
 that event's own tab.
 
-- **Events (home)** — `index.html`: live list of upcoming events pulled from the Sheet.
+- **Events (home)** — `index.html`: live list of upcoming events pulled from the Sheet, plus a
+  "Get in Touch" form (Full Name, Email Address, Message).
 - **RSVP** — `rsvp.html?event=<#>`: one event, a color‑coded capacity bar, and a 3‑field form
   (Name, Email, Location). Optional "pay ahead via Venmo".
 - **Photos** — `photos.html`: gallery + testimonials (placeholders for now).
-- **Consulting** — `consulting.html`: corporate/trade services + collaboration contact.
+- **Consulting** — `consulting.html`: corporate/trade services + collaboration contact. Not linked from the menu.
 
 No framework, no build step. Plain HTML/CSS/JS, hosted on GitHub Pages.
 
@@ -36,6 +37,9 @@ Everything lives in the Google Sheet:
 
 **RSVPs** for each event collect in their own tab named `"<#> — <Name>"` (e.g. `1 — Palate Development & Cupping`),
 created automatically on the first sign‑up, with columns: Timestamp · Name · Email · Location.
+**Get in Touch messages** collect in a **Messages** tab (created on the first message) and are emailed
+to `REPLY_TO` in `Code.gs`; replying to that email answers the visitor.
+
 Email "classes of people" by opening the relevant event tab (and/or filtering by Location).
 
 ---
