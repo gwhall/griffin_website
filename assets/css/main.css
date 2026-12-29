@@ -125,6 +125,7 @@ a:hover { color: var(--brown); }
 .btn--ghost:hover { background: rgba(59, 42, 32, 0.06); color: var(--brown); }
 .btn--venmo { border-color: var(--caramel-d); background: transparent; color: var(--caramel-d); }
 .btn--venmo:hover { background: rgba(166, 118, 75, 0.10); color: var(--caramel-d); }
+.hero-play { margin-top: 28px; }
 .btn[disabled] { opacity: 0.55; cursor: default; transform: none; box-shadow: none; }
 
 /* ---------------- Section headings ---------------- */
