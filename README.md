@@ -93,6 +93,6 @@ python3 -m http.server 8000
 - Automatic confirmation / segment emails (data is collected now; email sends can be added later).
 - Real logo, photos, video, and testimonials (currently tasteful placeholders).
 
-## Brew Competition game
+## Coffee Sport: Brewers Open (game)
 
-`game/index.html` (griffin.coffee/game) is a small 3D pour-over game. The tournament, people and scoring are all invented; keep real competition, brand and personal names out of it. The leaderboard is stored in each player's own browser. Everything except the 3D library and wood textures is inside that one file. `assets/game/` holds Three.js r188 (MIT) and a walnut texture from Poly Haven (CC0), so the game needs no outside services apart from Google Fonts. Browsers block it when opened by double-clicking; run `python3 -m http.server` in this folder and open `http://localhost:8000/game/`.
+`game/index.html` (griffin.coffee/game) is a small 3D pour-over game. Players pick one of Griffin's three recipes (`RECIPES` in the script), brew three cups in any order, then serve all the judges at once. The tournament, people and scoring are all invented; keep real competition, brand and personal names out of it. The leaderboard is stored in each player's own browser. Everything except the 3D library and wood textures is inside that one file. `assets/game/` holds Three.js r188 (MIT) and a walnut texture from Poly Haven (CC0), so the game needs no outside services apart from Google Fonts. Browsers block it when opened by double-clicking; run `python3 -m http.server` in this folder and open `http://localhost:8000/game/`.

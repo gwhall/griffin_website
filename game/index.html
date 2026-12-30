@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Brew Competition</title>
-<meta name="description" content="Step behind the brew bar. Three pour-overs, three judges, one clock." />
+<title>Coffee Sport: Brewers Open</title>
+<meta name="description" content="Make the same great cup three times" />
 <meta name="theme-color" content="#17110d" />
 <link rel="icon" href="data:," />
 <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -66,9 +66,10 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,t
 .sheet .go{position:sticky;bottom:12px;width:100%;margin:12px 0 0;padding:14px;text-align:center;box-shadow:0 0 0 14px var(--cream)}
 .sit .dials{grid-template-columns:1fr 1fr;margin-top:8px}.sit .pick small{display:none}.sit .pick button{padding:12px 8px;text-align:center}.sit .note{display:block;font-size:14px}.sit .sheet>p:not(.note){font-size:12.5px}.sit .rec td{padding:3px 3px!important}.sit .dial input{height:26px}.sit .rec{font-size:14px}.sit .dial{padding:8px 10px 0!important}.dial output{font-size:14px}.sit h3:has(+.rec){display:none}.sit .rec tr:nth-child(-n+3){display:none}.sit .rec td{padding:5px 3px}.sit .sheet p{margin-top:4px}}
 @media(max-width:640px) and (max-height:780px) and (max-aspect-ratio:1/1){.modal.sit .sheet{padding-bottom:0;max-height:78dvh}.modal.sit .go{position:sticky;bottom:14px;margin-bottom:14px;box-shadow:0 0 0 14px var(--cream)}.modal.sit .dials{gap:6px;margin-top:8px}.modal.sit .dial{margin-top:0;padding:8px 12px 0!important}.modal.sit h3{margin:12px 0 6px}}
-.intro{border:0}.intro h1{font-size:clamp(50px,8.6vw,116px)}.intro label{font:600 15px/1 var(--sans);margin-top:26px}.who{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}.intro .who .go{margin:0}
+.intro{border:0}.intro h1{font-size:clamp(50px,8.6vw,116px)}.intro label{font:600 15px/1 var(--sans);margin-top:26px}.who{display:flex;gap:22px;margin-top:12px;flex-wrap:wrap}.intro h1 small{display:block;font-size:.46em;line-height:1.25;letter-spacing:-.01em;color:var(--gold)}
+.serve{margin:0 0 6px;padding:20px 38px;font-size:20px;box-shadow:0 0 0 3px var(--gold),0 14px 40px rgba(0,0,0,.5)}
+.steps{display:flex;gap:1px;margin-top:10px;border-radius:12px;overflow:hidden;background:#d5c7ae}.steps div{flex:1;min-width:0;background:#f0e8d9;padding:11px 6px 12px;text-align:center}.steps small{display:block;font:500 13px/1.2 var(--sans);color:var(--muted);white-space:nowrap}.steps b{display:block;font:600 19px/1 var(--serif);margin-top:6px;font-variant-numeric:tabular-nums}.steps .dd{flex:1.7}.intro .who .go{margin:0}
 .who input{font:500 18px/1 var(--sans);color:var(--ink);background:var(--cream);border:0;border-radius:12px;padding:0 16px;height:51px;width:min(260px,100%);-webkit-user-select:text;user-select:text}.who input::placeholder{color:#7a6756}
-body:has(#skip) .say{top:auto;bottom:max(22px,env(safe-area-inset-bottom))}@media(max-width:640px){body:has(#skip) .say{bottom:84px}}
 .skip{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));padding:15px 20px}
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.chips button{background:#ece3d2;color:var(--ink);border-radius:12px;padding:16px 14px;text-align:left}.chips button[aria-pressed=true]{background:var(--brown);color:var(--cream)}
 .bars{display:grid;gap:9px;margin-top:16px}.bars div{display:grid;grid-template-columns:132px 1fr 34px;align-items:center;gap:12px;font-size:15px}.bars i{height:10px;border-radius:5px;background:#e2d6c1;overflow:hidden}.bars b{display:block;height:100%;border-radius:5px;background:#a6764b}.bars .hi b{background:#4f9a5b}.bars .lo b{background:#d39a3a}.bars em{font:600 16px/1 var(--sans);font-variant-numeric:tabular-nums;text-align:right}
@@ -76,21 +77,25 @@ details{margin-top:18px}summary{cursor:pointer;font-weight:600;color:var(--brown
 .board ol{list-style:none;padding:0;margin-top:16px;display:grid;gap:6px}.board li{display:grid;grid-template-columns:30px 1fr auto;align-items:center;padding:12px 14px;border-radius:10px;background:#ece3d2;font-variant-numeric:tabular-nums}.board li b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.board li em{font:600 20px/1 var(--serif)}.board li.me{background:var(--brown);color:var(--cream)}
 @media(max-width:640px){.card.drain .st{display:block;grid-column:1/-1;text-align:left;font-size:12.5px;opacity:1}.card.drain .t{display:none}.card.drain .g{text-align:left;grid-column:1/-1}.intro h1{font-size:54px}.intro p{font-size:17px;margin-top:12px}.intro label{margin-top:18px}.who{width:100%}.who input,.who .go{width:100%}.modal.sit .chips{gap:7px;margin-top:12px}.chips button{padding:14px 12px}.bars{gap:8px}.bars div{grid-template-columns:118px 1fr 30px;font-size:14px;gap:10px}}
 @media(max-height:480px) and (min-aspect-ratio:1/1){.card.drain .st{display:block}.card.drain .t{display:none}.intro h1{font-size:46px}.intro p{margin-top:8px}.intro label{margin-top:12px}.who{margin-top:7px}.who input{height:46px;width:200px}.intro .who .go{padding:15px 18px}.chips{grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}.chips button{padding:11px 8px;font-size:13px}.board li{padding:8px 12px}}
+.rp{margin-top:16px}.aim+.dials{margin-top:12px}
+@media(max-height:480px) and (min-aspect-ratio:1/1){.sit .rp{margin-top:9px}.sit .rp button{font-size:13px;line-height:1.15;padding:8px 6px}.sit .sheet>p.one{display:none}.steps{margin-top:7px}.steps div{padding:6px 3px}.steps small{font-size:12px}.steps b{font-size:16px;margin-top:3px}.sit .steps .dd{flex:2.1}.sit .sheet>p.aim{font-size:13.5px;margin-top:6px}.sit .aim+.dials{margin-top:6px}}
+.sit .sheet p.aim{margin-top:10px}
+@media(max-width:640px){.steps small{font-size:12px}.steps div{padding:9px 3px 10px}.steps b{font-size:17px}.steps .dd small{white-space:normal}.steps{align-items:stretch}.steps .dd{flex:1.35}.steps small{min-height:1.2em}.sit .sheet>p.one{display:none}.modal.sit .pick button{line-height:1.2;font-size:14.5px}.modal.sit .dial{margin-top:0}}
 </style>
 </head>
 <body>
-<canvas id="c" aria-label="Brew Competition stage"></canvas>
+<canvas id="c" aria-label="Brewers Open stage"></canvas>
 <div class="say" id="say" aria-live="polite"></div>
 <div class="hud" id="hud" hidden>
   <div class="top"><div class="clock" id="clock"><small id="round">Round 1</small><span id="time">10:00</span></div>
     <div class="tools"><button class="tool" id="cardBtn">Recipe card</button><button class="tool" id="mute">Sound on</button><a class="tool" href="../">Exit</a></div></div>
-  <div class="bottom"><div class="cue" id="cue"></div><div class="gauge" id="gauge"><i></i></div><div class="cards" id="cards"></div></div>
+  <div class="bottom"><div class="cue" id="cue"></div><div class="gauge" id="gauge"><i></i></div><button class="go serve" id="serve" hidden>Serve The Judges</button><div class="cards" id="cards"></div></div>
 </div>
 <div class="recipe" id="recipe" hidden></div>
 <div id="ui"></div>
 <div class="load" id="load"><div><b>Setting the stage</b><div><i></i></div></div></div>
 <script type="module">
-/* Brew Competition, a small pour-over game for griffin.coffee.
+/* Coffee Sport: Brewers Open, a small pour-over game for griffin.coffee.
    Order of this file: 1 sculpting and people, 2 textures, materials and stage, 3 water physics, 4 judging and leaderboard, 5 rendering, sound and the game. */
 import * as THREE from '../assets/game/three.min.js';
 const {RoundedBoxGeometry,UnrealBloomPass,FullScreenQuad}=THREE;
@@ -303,7 +308,7 @@ function buildVenue(scene){
   // Timber feature wall and lit sign
   const slats=new THREE.InstancedMesh(rbox(.62,21,.7,.08),new THREE.MeshStandardMaterial({map:TEX.slat,roughness:.6}),46),mt=new THREE.Matrix4();for(let i=0;i<46;i++){mt.makeTranslation(-20.7+i*.92,5.5,-43.2);slats.setMatrixAt(i,mt);slats.setColorAt(i,new THREE.Color().setHSL(.07,.25,.55+.2*Math.sin(i*7.7)))}slats.receiveShadow=true;scene.add(slats);
   mesh(new THREE.PlaneGeometry(43,21.4),new THREE.MeshStandardMaterial({color:'#160e0a',roughness:1}),scene,0,5.5,-43.6);
-  const sign=paint(2048,512,(g,w,h)=>{g.clearRect(0,0,w,h);g.textAlign='center';g.fillStyle='#ffe9c4';g.font='600 214px Fraunces, Georgia, serif';g.fillText('Brew Competition',w/2,265);g.font='500 62px Inter, system-ui, sans-serif';g.letterSpacing='26px';g.fillText('SANTA CRUZ',w/2+13,400)});
+  const sign=paint(2048,512,(g,w,h)=>{g.clearRect(0,0,w,h);g.textAlign='center';g.fillStyle='#ffe9c4';g.font='600 236px Fraunces, Georgia, serif';g.fillText('Brewers Open',w/2,265);g.font='500 58px Inter, system-ui, sans-serif';g.letterSpacing='16px';g.fillText('COFFEE SPORT, SANTA CRUZ',w/2+8,400)});
   const sg=mesh(new THREE.PlaneGeometry(27,6.75),new THREE.MeshBasicMaterial({map:sign,transparent:true,color:new THREE.Color(1.75,1.5,1.15),fog:false}),scene,0,8.3,-42.5);sg.castShadow=false;
   const glow=mesh(new THREE.PlaneGeometry(46,18),new THREE.MeshBasicMaterial({map:TEX.soft,color:'#ff9c4a',transparent:true,opacity:.2,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}),scene,0,8.3,-42.4);glow.castShadow=false;
   // Banners
@@ -346,9 +351,9 @@ function buildBar(scene){const B=new THREE.Group();scene.add(B);
   mesh(rbox(15.4,.05,3.7,.02),new THREE.MeshPhysicalMaterial({color:'#2b2623',roughness:1,sheen:1,sheenColor:new THREE.Color('#6b5b50'),bumpMap:TEX.weave,bumpScale:1.2}),B,0,.02,.5);
   return B}
 const DRIPPERS={
-  conical:{name:'Conical',note:'Quick and vivid. Punishes a sloppy pour.',finish:144,touch:1.5,top:.98,bot:.12,h:1.12,mat:()=>M.ceramic},
-  flat:{name:'Flat-Bottom',note:'Slow, sweet and forgiving.',finish:156,touch:.6,top:.95,bot:.55,h:.86,mat:()=>new THREE.MeshPhysicalMaterial({color:'#d3cbc0',roughness:.25,metalness:1,side:THREE.DoubleSide})},
-  hybrid:{name:'Hybrid Ribbed',note:'Balanced, with a steady drawdown.',finish:150,touch:1,top:.98,bot:.36,h:1.0,mat:()=>new THREE.MeshPhysicalMaterial({color:'#dd8f92',roughness:.28,clearcoat:.8,clearcoatRoughness:.15,side:THREE.DoubleSide})}
+  conical:{name:'Conical',note:'Quick and vivid',finish:144,touch:1.5,top:.98,bot:.12,h:1.12,mat:()=>M.ceramic},
+  flat:{name:'Flat-Bottom',note:'Slow, sweet and forgiving',finish:156,touch:.6,top:.95,bot:.55,h:.86,mat:()=>new THREE.MeshPhysicalMaterial({color:'#d3cbc0',roughness:.25,metalness:1,side:THREE.DoubleSide})},
+  hybrid:{name:'Hybrid',note:'Balanced, with a steady drawdown',finish:150,touch:1,top:.98,bot:.36,h:1.0,mat:()=>new THREE.MeshPhysicalMaterial({color:'#dd8f92',roughness:.28,clearcoat:.8,clearcoatRoughness:.15,side:THREE.DoubleSide})}
 };
 const CARAFE=[[0,.03],[.78,.03],[.9,.1],[.95,.3],[.9,.72],[.7,1.08],[.52,1.26],[.5,1.38],[.56,1.5]];
 const carafeR=y=>{for(let i=1;i<CARAFE.length;i++)if(y<=CARAFE[i][1]&&i>1){const a=CARAFE[i-1],b=CARAFE[i];return mix(a[0],b[0],(y-a[1])/(b[1]-a[1]||1))}return .5};
@@ -458,7 +463,7 @@ const drained=b=>b.pond<.4&&b.q<.34;
 /* Seconds until this cup is ready, found by running the same solver ahead of time on a copy. */
 function drainLeft(b,K){const c={S:b.S.slice(),pond:b.pond,q:b.q};let t=0;for(;t<240&&!drained(c);t+=.4)seep(c,0,.4,K);return t}
 /* Set each brewer's K so that a perfect pour finishes exactly on its target time. */
-function calibrate(targets,at,rate,finish){const run=K=>{const b=newBed();let p=0,i=0,t=0;for(;t<400;t+=.08){let w=0;if(i<3&&t>=at[i]){w=rate*.08;p+=w;if(p>=targets[i])i++}seep(b,w,.08,K);if(i===3&&t>at[2]+12&&drained(b))break}return t};
+function calibrate(targets,at,rate,finish){const N=targets.length,run=K=>{const b=newBed();let p=0,i=0,t=0;for(;t<400;t+=.08){let w=0;if(i<N&&t>=at[i]){w=(rate[i]??rate)*.08;p+=w;if(p>=targets[i])i++}seep(b,w,.08,K);if(i===N&&t>at[N-1]+12&&drained(b))break}return t};
   let a=.3,b=14;for(let i=0;i<24;i++){const m=(a+b)/2;run(m)>finish?a=m:b=m}return(a+b)/2}
 
 /* ---------- JUDGING: our own rubric, and feedback written from the actual numbers ---------- */
@@ -472,15 +477,15 @@ const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
 /* What a cup really tastes of. A fast brew leans sharp, a long one leans dark. */
 const inCup=c=>{const n=COFFEES[G.coffee].notes,t=c.score.taste;return t==='sour'?[...n.slice(0,2),...FAST]:t==='bitter'?[...n.slice(2),...LONG]:t==='soft'?[...n.slice(0,3)]:n};
 const CATS=[['aroma','Aroma'],['flavor','Flavor'],['aftertaste','Aftertaste'],['acidity','Acidity'],['body','Body'],['balance','Balance']];
-function judgeCup(g){const D=DRIPPERS[G.dripper],w=(e,free,span)=>clamp(1-Math.max(0,Math.abs(e)-free)/span),P=TARGET.map((t,i)=>g.pours[i]?w(g.pours[i].weight-t,8,28):0),T=[1,2].map(i=>g.pours[i]?w(g.pours[i].start-AT[i],5,24):0),d=g.t-D.finish,ev=clamp(g.even+(D.touch<1?.15:0));
-  const p=(P[0]+P[1]+P[2])/3,tm=(T[0]+T[1])/2,slow=w(Math.max(0,d),8,45),fast=w(Math.min(0,d),8,45),dr=slow*fast,pc=v=>Math.round(clamp(v)*100);
-  const cats={aroma:pc(.65*P[0]+.35*ev),flavor:pc(.35*p+.3*dr+.35*ev),aftertaste:pc(.65*slow+.15*fast+.2*ev),acidity:pc(.45*fast+.4*T[0]+.15*P[1]),body:pc(.65*P[2]+.35*fast),balance:pc(.4*p+.3*tm+.3*dr)};
-  const total=Math.round(Object.values(cats).reduce((a,b)=>a+b)/6),taste=d<-14||g.poured<195?'sour':d>14||g.poured>250?'bitter':total>=82?'good':'soft';return{total,cats,ev,dr,taste,d}}
+function judgeCup(g){const D=DRIPPERS[G.dripper],w=(e,free,span)=>clamp(1-Math.max(0,Math.abs(e)-free)/span),P=TARGET.map((t,i)=>g.pours[i]?w(g.pours[i].weight-t,8,28):0),T=AT.slice(1).map((a,i)=>g.pours[i+1]?w(g.pours[i+1].start-a,8,30):0),mean=a=>a.reduce((x,y)=>x+y,0)/a.length,d=g.t-finishAt(),ev=clamp(g.even+(D.touch<1?.15:0));
+  const p=mean(P),tm=mean(T),slow=w(Math.max(0,d),11,45),fast=w(Math.min(0,d),11,45),dr=slow*fast,pc=v=>Math.round(clamp(v)*100);
+  const cats={aroma:pc(.65*P[0]+.35*ev),flavor:pc(.35*p+.3*dr+.35*ev),aftertaste:pc(.65*slow+.15*fast+.2*ev),acidity:pc(.45*fast+.4*T[0]+.15*P[1]),body:pc(.65*P.at(-1)+.35*fast),balance:pc(.4*p+.3*tm+.3*dr)};
+  const total=Math.round(Object.values(cats).reduce((a,b)=>a+b)/6),taste=d<-17||g.poured<TARGET.at(-1)-30?'sour':d>17||g.poured>TARGET.at(-1)+25?'bitter':total>=82?'good':'soft';return{total,cats,ev,dr,taste,d}}
 /* Where the round's score comes from: the six cup scores, then flavor notes, service and consistency. */
 function scoreRound(cups,picks,clock){const done=cups.filter(Boolean),avg=f=>cups.reduce((a,c)=>a+(c?f(c):0),0)/3,sd=f=>{const v=done.map(f),m=v.reduce((a,b)=>a+b,0)/v.length;return Math.sqrt(v.reduce((a,b)=>a+(b-m)**2,0)/v.length)};
   const cats={};for(const[k]of CATS)cats[k]=Math.round(avg(c=>c.score.cats[k]));
   cups.forEach(c=>{if(c)c.match=picks.filter(n=>inCup(c).includes(n))});cats.notes=Math.round(avg(c=>c.match.length/3*100));
-  const fresh=avg(c=>clamp(1-Math.max(0,c.wait-45)/150));cats.service=Math.round(100*(.5*done.length/3+.35*fresh+.15*(done.length===3?clamp(clock/45):0)));
+  const fresh=avg(c=>clamp(1-Math.max(0,c.wait-(RECIPES[G.recipe].slow?260:45))/150));cats.service=Math.round(100*(.5*done.length/3+.35*fresh+.15*(done.length===3?clamp(clock/45):0)));
   const con=done.length<2?0:Math.round(clamp(1-Math.max(0,sd(c=>c.poured)-3)/24-Math.max(0,sd(c=>c.t)-4)/45)*100*done.length/3),cup=CATS.reduce((a,[k])=>a+cats[k],0)/6;
   const total=done.length?Math.round(cup*.74+cats.notes*.08+cats.service*.09+con*.09*(.3+.7*cup/100)):0;return{cats,con,cup,fresh,total,done:done.length}}
 
@@ -493,24 +498,24 @@ const PRAISE={
   balance:['Everything in the cup sat in proportion.','Nothing shouted, nothing hid. Beautiful balance.','The balance was the quiet star of this cup.']};
 /* Each tip names what actually happened in that cup. */
 const TIP={
-  aroma:c=>{const w=Math.round(c.pours[0]?.weight??0);return Math.abs(w-45)>8?`The bloom landed at ${w}g. Bring it closer to 45g and the aroma will open up.`:'Slightly wider circles during the bloom would lift the aroma further.'},
-  flavor:c=>c.score.ev<.7?'Keep the kettle circling so every bit of coffee gets wet. The flavor will come forward.':'Hitting all three weights a little closer would bring the flavor into focus.',
+  aroma:c=>{const w=Math.round(c.pours[0]?.weight??0);return Math.abs(w-TARGET[0])>8?`The bloom landed at ${w}g. Bring it closer to ${TARGET[0]}g and the aroma will open up.`:'Slightly wider circles during the bloom would lift the aroma further.'},
+  flavor:c=>c.score.ev<.7?'Keep the kettle circling so every bit of coffee gets wet. The flavor will come forward.':'Hitting every pour weight a little closer would bring the flavor into focus.',
   aftertaste:c=>c.score.d>8?`This one drained in ${fmtUp(c.t)}, a touch long. A quicker finish will keep the aftertaste sweet.`:'A more even pour would stretch that pleasant finish.',
-  acidity:c=>{const s=c.pours[1]?.start;return s===undefined?'A second pour at 0:30 would bring the acidity to life.':Math.abs(s-30)>5?`Your second pour began at ${fmtUp(s)}. Starting nearer 0:30 will sharpen the acidity.`:c.score.d<-8?`It drained early, at ${fmtUp(c.t)}. A little more time will soften the acidity.`:'Bringing the second pour right to 135g will polish the acidity.'},
-  body:c=>{const w=Math.round(c.poured);return w>233?`The cup finished at ${w}g. Stopping at 225g will give it more body.`:w<217?`The cup finished at ${w}g. Going all the way to 225g will fill out the body.`:'A slightly slower drawdown would add some weight to the body.'},
-  balance:c=>c.pours.length<3?`I counted ${c.pours.length===1?'one pour':'two pours'}. All three will bring the cup into balance.`:'Landing each pour on its mark and its time will tie the whole cup together.'};
+  acidity:c=>{const s=c.pours[1]?.start;return s===undefined?`A second pour at ${fmtUp(AT[1])} would bring the acidity to life.`:Math.abs(s-AT[1])>8?`Your second pour began at ${fmtUp(s)}. Starting nearer ${fmtUp(AT[1])} will sharpen the acidity.`:c.score.d<-8?`It drained early, at ${fmtUp(c.t)}. A little more time will soften the acidity.`:`Bringing the second pour right to ${TARGET[1]}g will polish the acidity.`},
+  body:c=>{const w=Math.round(c.poured),e=TARGET.at(-1);return w>e+8?`The cup finished at ${w}g. Stopping at ${e}g will give it more body.`:w<e-8?`The cup finished at ${w}g. Going all the way to ${e}g will fill out the body.`:'A slightly slower drawdown would add some weight to the body.'},
+  balance:c=>c.pours.length<TARGET.length?`I counted ${['no pours','one pour','two pours','three pours'][c.pours.length]}. All ${['','','two','three','four'][TARGET.length]??TARGET.length} will bring the cup into balance.`:'Landing each pour on its mark and its time will tie the whole cup together.'};
 const OPEN=[[92,['Wonderful work.','I loved this one.','A beautiful cup, thank you.']],[78,['Really nice brewing.','This was a pleasure to drink.','A confident cup.']],[60,['There’s a lot to like here.','I can taste where you’re heading.','A promising cup.']],[0,['Thank you for sharing this with us.','I’m glad I got to taste this.','I appreciate the care you took.']]];
 const open=(s,i)=>OPEN.find(o=>s>=o[0])[1][i];
 function noteLine(c,i){const m=c.match,miss=inCup(c).filter(n=>!m.includes(n)).slice(0,2).map(s=>s.toLowerCase());
   if(m.length===3)return['All three of your flavor notes were right there.','You called every flavor note. I ticked all three.','Your description matched my cup exactly.'][i];
   if(m.length)return`I found your ${list(m.map(s=>s.toLowerCase()))}${miss.length?`, and some ${miss[0]} you could mention too`:''}.`;
   return`I tasted more ${list(miss)}, so try naming those next time.`}
-function judgeSays(c,i){if(!c)return'I didn’t get to taste a cup this time, and I’d love to next round. Start your next brew while one drains and you’ll have time for all three.';
+function judgeSays(c,i){if(!c)return['I didn’t get to taste a cup this time, and I’d love to next round.','Your cups smelled inviting from here. I hope I get to taste one next time.','You were close. Keep moving between your cups and you’ll get there.'][i];
   // Judges each speak to a different strength and a different gap, so three similar cups still get three useful answers
   const k=Object.entries(c.score.cats).sort((a,b)=>b[1]-a[1]),top=k.filter(x=>x[1]>=k[0][1]-6&&x[1]>=55),gaps=k.filter(x=>x[1]<90).reverse(),hi=top[i%top.length],lo=gaps[i%gaps.length];
   return`${open(c.score.total,i)} ${hi?PRAISE[hi[0]][i]:''} ${lo?TIP[lo[0]](c):['I have nothing to correct.','I wouldn’t change a thing.','Please brew it exactly this way again.'][i]} ${noteLine(c,i)}`.replace(/  +/g,' ')}
 function headSays(r,name){const s=r.cats.service,o=r.total>=84?`${name}, that was a superb service.`:r.total>=68?`${name}, that was a strong and thoughtful service.`:`${name}, thank you for bringing your coffee to our table.`;
-  const v=r.done<3?`You served ${r.done} of 3 cups, so overlapping your brews is the place to gain the most.`:r.fresh<.8?'Some cups waited on the bar for a while. Serve each one as it finishes and your service score will climb.':s>=90?'Every cup reached us promptly, and you looked after the whole table.':'You looked after us well, right up against the clock.';
+  const v=r.done<3?'The clock stopped before the cups reached us. Start each cup while the last one is resting, then serve all three together.':r.fresh<.8?'Some cups waited on the bar for a while. Brew them closer together, serve as soon as they’re ready, and your service score will climb.':s>=90?'Every cup reached us promptly, and you looked after the whole table.':'You looked after us well, right up against the clock.';
   const c=r.done<2?'':r.con>=88?'The cups were remarkably alike, which is very hard to do.':r.con>=60?'The cups were close to each other. Matching their weights and times even more tightly is your next step.':'Each cup had its own character. Repeating the same weights and times will bring them together.';
   return[o,v,c].filter(Boolean).join(' ')}
 
@@ -623,12 +628,27 @@ function boxUV(g){const p=g.attributes.position,u=g.attributes.uv;for(let i=0;i<
 function labelBag(){const c=COFFEES[G.coffee];bag.userData.label.material.map?.dispose();bag.userData.label.material.map=paint(512,580,(g,w,h)=>{g.fillStyle=c.tint;g.fillRect(0,0,w,h);g.fillStyle='#fff7e8';g.textAlign='center';g.font='600 82px Fraunces, Georgia, serif';c.name.split(' ').forEach((s,i,a)=>g.fillText(s,w/2,230+i*84-(a.length-1)*36));g.font='600 29px Inter, sans-serif';g.fillText('Medium-light roast',w/2,410);g.fillText('Competition lot',w/2,500)});bag.userData.label.material.needsUpdate=true}
 
 /* ---------- GAME RULES ---------- */
-const SPEED=4,TARGET=[45,135,225],AT=[0,30,70],FLOW=23;
-const G={phase:'load',round:1,clock:600,focus:-1,coffee:'geisha',dripper:'conical',name:'',picks:[],peeked:false,cardOpen:false,pouring:false,cut:0,cups:[],served:0,flow:0,aim:{x:0,y:0}};
+/* Griffin's three recipes. to = scale weight at the end of each pour, at = when it starts, finish = target drawdown time.
+   slow = the pour that is one long thin stream, by = when that pour should end. speed = game seconds per real second: recipes that
+   go round the three cups run gently, and the single long pour (which can't be shared between cups) runs quicker.
+   The same recipe is used for every cup in both rounds. */
+const GRINDS=['Espresso fine','Table salt','Kosher salt','Coarse sea salt'];
+const RECIPES={
+  classic:{name:'3-Pour Classic',note:'Even and balanced',temp:200,grind:3,to:[45,135,225],at:[0,35,75],finish:150,speed:2},
+  single:{name:'Bloom, then Continuous Pour',note:'Low agitation',temp:200,grind:3,to:[45,225],at:[0,30],finish:150,speed:5,slow:1,by:95},
+  pulse:{name:'4-Pour Pulse',note:'More extraction',temp:200,grind:3,to:[45,105,165,225],at:[0,30,60,90],finish:150,speed:2}};
+const RUSH=8,FLOW=23;let TARGET,AT,SPEED=2;const finishAt=()=>RECIPES[G.recipe].finish;
+/* Share of the kettle's full flow used for pour i */
+const flowOf=i=>{const R=RECIPES[G.recipe];return R.slow===i?(R.to[i]-R.to[i-1])/(R.by-R.at[i])*R.speed/FLOW:1};
+const G={phase:'load',round:1,clock:600,focus:-1,coffee:'geisha',dripper:'conical',recipe:'classic',name:'',picks:[],peeked:false,cardOpen:false,pouring:false,cups:[],flow:0,aim:{x:0,y:0}};
 const fmt=s=>{s=Math.max(0,Math.ceil(s-.001));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},fmtUp=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-for(const d of Object.values(DRIPPERS))d.k=calibrate(TARGET,AT,FLOW/SPEED,d.finish);
-const fresh=()=>({step:'empty',t:0,poured:0,bed:newBed(),out:0,dose:0,pours:[],last:-99,cover:null,even:1,flowing:false});
-function resetStage(){if(confetti)confetti.visible=ribbon.visible=false;stations.forEach((s,i)=>{s.g=fresh();s.build(G.dripper);s.dry();s.setBrew(0);s.setBed(0,0);s.dripStop();s.ripple(0,0,0,0,.016);s.car.position.set(0,.37,-.15);s.car.rotation.set(0,0,0);s.hd.rotation.y=-.5;s.drip.visible=true;const c=table.cups[i];c.userData.coffee.visible=false;c.position.copy(judges[i]?.userData.home??c.position)});judges.forEach(j=>{const u=j.userData;u.act='write';u.at=0;u.cup.position.copy(u.home);u.cup.rotation.x=0;u.grip.visible=false});JET.clear();G.jet=-1;seatAll();G.focus=-1;G.pouring=false;G.served=0;G.cut=0;labelBag()}
+function setRecipe(){const R=RECIPES[G.recipe];TARGET=R.to;AT=R.at;SPEED=R.speed;
+  // A conical brewer drains a little ahead of the target and a flat one a little behind, both well inside what the judges forgive
+  DRIPPERS[G.dripper].k=calibrate(TARGET,AT,TARGET.map((_,i)=>FLOW*flowOf(i)/SPEED),R.finish+DRIPPERS[G.dripper].finish-150);
+  const gg=$('gauge');gg.querySelectorAll('span').forEach(e=>e.remove());TARGET.forEach(t=>gg.insertAdjacentHTML('beforeend',`<span style="left:${t/gMax()*100}%"><em>${t}</em></span>`))}
+const gMax=()=>TARGET.at(-1)/.9;
+const fresh=()=>({step:'empty',t:0,poured:0,bed:newBed(),out:0,dose:0,pours:[],last:-99,cover:null,even:1,rt:0,flowing:false});
+function resetStage(){if(dosing){dosing.userData.job=null;dosing.userData.queue=[];dosing.position.copy(dosing.userData.home);dosing.rotation.z=0;grains.visible=false}if(confetti)confetti.visible=ribbon.visible=false;stations.forEach((s,i)=>{s.g=fresh();s.build(G.dripper);s.dry();s.setBrew(0);s.setBed(0,0);s.dripStop();s.ripple(0,0,0,0,.016);s.car.position.set(0,.37,-.15);s.car.rotation.set(0,0,0);s.hd.rotation.y=-.5;s.car.visible=s.drip.visible=true;const c=table.cups[i];c.userData.coffee.visible=false;c.position.copy(judges[i]?.userData.home??c.position)});judges.forEach(j=>{const u=j.userData;u.act='write';u.at=0;u.cup.position.copy(u.home);u.cup.rotation.x=0;u.grip.visible=false});JET.clear();G.jet=-1;seatAll();G.focus=-1;G.pouring=false;labelBag()}
 const say=(who,text,sec=3.6)=>{const e=$('say');e.innerHTML=`<b>${who}</b>${text}`;e.classList.add('on');G.who=who;G.talkFor=Math.min(sec,.5+text.length*.045);clearTimeout(say.t);say.t=setTimeout(()=>e.classList.remove('on'),sec*1000)};
 const shot=(p,l,fov,foc,ap,ease=3.2)=>{goal.pos.set(...p);goal.look.set(...l);goal.fov=fov;goal.foc=foc??goal.pos.distanceTo(goal.look);goal.ap=ap;camEase=ease};
 /* Frame a group of props in the clear space to the right of an open panel, whatever the window size. */
@@ -638,78 +658,69 @@ function beside(c,width,dir,fov,ap){const e=$('ui').querySelector('.sheet').getB
 function above(c,width,height,dir,fov,ap){const free=$('ui').querySelector('.sheet').getBoundingClientRect().top,a=innerWidth/innerHeight,tv=Math.tan(lens(fov,a)*Math.PI/360),d=Math.max(width/(2*tv*a*.94),height/(2*tv*free/innerHeight*.86)),n=new THREE.Vector3(...dir).normalize();
   const p=new THREE.Vector3(...c).addScaledVector(n,d),pitch=-Math.asin(n.y)-Math.atan((1-free/innerHeight)*tv),yaw=Math.atan2(-n.x,-n.z);
   shot(p.toArray(),[p.x+Math.sin(yaw)*Math.cos(pitch)*d,p.y+Math.sin(pitch)*d,p.z+Math.cos(yaw)*Math.cos(pitch)*d],fov,d,ap,1.8)}
-let reframe=null;addEventListener('resize',()=>{if(G.phase==='setup')reframe?.();if(G.phase==='play'&&G.focus>=0&&G.cut<=0)brewShot(stations[G.focus].S.position.x)});
+let reframe=null;addEventListener('resize',()=>{if(G.phase==='setup')reframe?.();if(G.phase==='play'&&G.focus>=0)brewShot(stations[G.focus].S.position.x)});
 const wide=()=>shot([0,7.7,13],[.9,1.25,-4.5],45,17,.2);
 /* Frame the cup so everything from the spout to the scale's display sits above the hint and the pour bar. */
 function brewShot(x){const H=innerHeight,tall=innerWidth<H,clear=Math.min($('cue').getBoundingClientRect().top,tall&&innerWidth<641?$('cards').getBoundingClientRect().bottom-(H<=700?186:206):1e4,$('gauge').getBoundingClientRect().top)-8,fov=35,tv=Math.tan(lens(fov,innerWidth/H)*Math.PI/360),el=tall?.74:.75,az=-.045,n=new THREE.Vector3(Math.sin(az)*Math.cos(el),Math.sin(el),Math.cos(az)*Math.cos(el));
   const C=new THREE.Vector3(x,1.75,.6),ang=(p,y,z)=>Math.atan2(y-p.y,p.z-z);let d=7.4,p,th;for(;d<15;d+=.1){p=C.clone().addScaledVector(n,d);th=ang(p,.38,2.14)-Math.atan((1-2*clear/H)*tv);if(th+Math.atan((1-2*(tall?70:4)/H)*tv)>=ang(p,3.75,.35))break}
   shot(p.toArray(),[x+(tall?0:.05),p.y+Math.tan(th)*(p.z-.35),.35],fov,p.distanceTo(new THREE.Vector3(x,2,.4)),.42,4.2)}
-function focus(i){if(G.phase!=='play'||G.cut>0)return;endPour();G.focus=i;if(i<0){wide();return}const x=stations[i].S.position.x;hud();brewShot(x)}
+function focus(i){if(G.phase!=='play')return;endPour();if(i!==G.focus)kettle.userData.there=false;G.focus=i;if(i<0){wide();return}const x=stations[i].S.position.x;hud();brewShot(x)}
 const kettleYaw=()=>innerWidth<innerHeight?.6:.42; // body swings back toward the judges, clear of the next cup
-const busy=()=>G.round===1?stations.findIndex(s=>['dosing','ready'].includes(s.g.step)||s.g.step==='brew'&&!s.g.allPoured):-1;
-function dose(i){const s=stations[i];if(G.phase!=='play'||s.g.step!=='empty')return;const b=busy();if(b>=0&&b!==i){say('MC','Finish pouring the cup you started, then begin the next one while it drains.');return}
-  s.g.step='dosing';dosing.userData.job={i,t:0};snd.start();snd.grounds()}
-function startPour(){const s=stations[G.focus];if(G.phase!=='play'||G.cut>0||!s||!['ready','brew'].includes(s.g.step))return;const g=s.g;if(g.step==='ready'){g.step='brew';snd.beep()}
-  const now=g.t,p=g.pours;if(!p.length||(now-g.last>9&&p.length<3)){p.push({start:now,end:now,weight:0});g.cover=new Set()}G.pouring=true}
-function endPour(){if(!G.pouring)return;G.pouring=false;const s=stations[G.focus];if(!s)return;const g=s.g;g.allPoured=g.pours.length===3;const p=g.pours.at(-1);p.even=clamp(g.cover.size/7);g.even=g.pours.reduce((a,q)=>a+(q.even??1),0)/g.pours.length;hud()}
-function serve(i){const s=stations[i];if(G.phase!=='play'||s.g.step!=='done'||G.cut>0)return;endPour();s.g.step='served';s.g.score=judgeCup(s.g);s.g.wait=(s.g.doneAt??G.clock)-G.clock;s.dripStop();G.cut=5.7;G.job={i,t:0};const jx=-5.6+i*5.6;shot([jx*.55+(i===1?1.7:0),4.3,-1.6],[jx,1.25,-13.6],37,12.2,.8,2.4);snd.clink();hud()}
-function begin(){kettle.userData.temp(200);G.phase='play';G.clock=600;G.picks=[];G.peeked=false;G.cardOpen=false;$('recipe').hidden=true;resetStage();$('ui').innerHTML='';$('hud').hidden=false;focus(1);snd.start();snd.beep();snd.tone(1900,.3,.07,'sine',.18);
-  say('MC',G.round===1?'Your ten minutes start now. Good luck!':'Welcome to the Final. Ten minutes, three cups. Move between them whenever you like.',4.8)}
-function finish(timeout){if(G.phase!=='play')return;endPour();snd.setPour(0,0);G.phase='describe';G.timeout=timeout;stations.forEach(s=>s.dripStop());$('hud').hidden=true;$('recipe').hidden=true;$('say').classList.remove('on');
+function dose(i){const s=stations[i];if(G.phase!=='play'||s.g.step!=='empty')return;
+  s.g.step='dosing';if(dosing.userData.job)dosing.userData.queue.push(i);else pourGrounds(i);hud()}
+function pourGrounds(i){dosing.userData.job={i,t:0};snd.start();snd.grounds()}
+function startPour(){const s=stations[G.focus];if(G.phase!=='play'||!s||!['ready','brew'].includes(s.g.step))return;const g=s.g;if(g.step==='ready'){g.step='brew';snd.beep()}
+  const now=g.t,p=g.pours;if(!p.length||(now-g.last>9&&p.length<TARGET.length)){p.push({start:now,end:now,weight:0});g.cover=new Set()}G.pouring=true}
+function endPour(){if(!G.pouring)return;G.pouring=false;const s=stations[G.focus];if(!s)return;const g=s.g;g.allPoured=g.pours.length===TARGET.length&&g.poured>=TARGET.at(-1)-EDGE;const p=g.pours.at(-1);p.even=clamp(g.cover.size/7);g.even=g.pours.reduce((a,q)=>a+(q.even??1),0)/g.pours.length;hud()}
+function begin(){setRecipe();kettle.userData.temp(RECIPES[G.recipe].temp);G.phase='play';G.clock=600;G.picks=[];G.peeked=false;G.cardOpen=false;$('recipe').hidden=true;resetStage();$('ui').innerHTML='';$('hud').hidden=false;G.ready=false;focus(0);snd.start();snd.beep();snd.tone(1900,.3,.07,'sine',.18);
+  say('MC',G.round===1?'Your ten minutes start now. Good luck!':'Welcome to the Final. Same recipe, three fresh cups, ten more minutes.',4.8)}
+function finish(timeout){if(!['play','serve'].includes(G.phase))return;endPour();$('ui').innerHTML='';snd.setPour(0,0);G.phase='describe';G.timeout=timeout;stations.forEach(s=>s.dripStop());$('hud').hidden=true;$('recipe').hidden=true;$('say').classList.remove('on');
   const n=stations.filter(s=>s.g.step==='served').length;if(n)snd.clap(.7);tableShot();n?setTimeout(showDescribe,900):score()}
 const tableShot=()=>innerWidth<innerHeight?shot([.6,5.6,2.4],[.6,-3.4,-13.6],36,15.5,.5,1.7):shot([-.6,5.2,.6],[-2.6,1.1,-13.6],42,14.4,.5,1.7);
 function score(){G.phase='score';const cups=stations.map(s=>s.g.step==='served'?s.g:null),r=scoreRound(cups,G.picks,G.clock);r.peek=G.peeked||r.done<3?0:2;r.total=Math.min(100,r.total+r.peek);Object.assign(r,{cups,timeout:G.timeout});G.result=r;
   const over=G.round===2||r.total<68;if(over)Object.assign(r,record(G.name||'You',r.total));const win=G.round===2&&r.total>=84;if(r.done===3)snd.clap(r.total>=70?1.6:.8);
   if(win){party();innerWidth<innerHeight?shot([2.9,6.9,1.2],[2.9,5.6,-16],36,18,.12,1.9):shot([1.2,6.6,2.5],[1.4,4.6,-16],40,19,.12,1.9)}setTimeout(showScore,win?3600:700)}
-function party(){confetti.visible=true;confetti.userData.forEach(c=>c.p.set(Math.random()*20,5+Math.random()*13,-7-Math.random()*9));snd.clap(2.2);[523,659,784,1047].forEach((f,i)=>snd.tone(f,.9,.07,'triangle',i*.13));say('MC',`${esc(G.name)} is our Brew Champion!`,3.4)}
+function party(){confetti.visible=true;confetti.userData.forEach(c=>c.p.set(Math.random()*20,5+Math.random()*13,-7-Math.random()*9));snd.clap(2.2);[523,659,784,1047].forEach((f,i)=>snd.tone(f,.9,.07,'triangle',i*.13));say('MC',`${esc(G.name)} is our Brewers Open Champion!`,3.4)}
 
-/* ---------- OPENING: the judges walk on, shake hands with the competitor, and the MC says hello ---------- */
-const CAST=()=>[...judges,headJudge],MEET={z:-7,judge:-2.55,hero:2.7,y:2.5},STEP=2.75,FIRST=1.1,HOLD=.8,MCT=FIRST+4*STEP-.5,ENDT=MCT+5.5;
-const SPOTS=[[16.2,-12.8],[10.9,-12.8],[5.6,-12.8],[-7,-12.8]];
-function seatAll(){stations.forEach(s=>s.S.visible=true);propClock.visible=true;table.T.visible=true;mc.visible=hero.visible=false;headJudge.visible=true;CAST().forEach((j,i)=>{j.visible=true;j.position.set(i<3?-5.6+i*5.6:11.4,1.75,-14.1);j.rotation.y=0;j.userData.clip.visible=j.userData.pen.visible=true})}
-const cutTo=()=>{view.pos.copy(goal.pos);view.look.copy(goal.look);for(const q of['fov','ap','foc'])view[q]=goal[q];outQ.material.uniforms.fade.value=0};
-function showOpening(){G.phase='opening';G.open=0;G.said=0;resetStage();table.T.visible=false;stations.forEach(s=>s.S.visible=false);propClock.visible=false;hero.visible=mc.visible=true;CAST().forEach(j=>{const u=j.userData;u.clip.visible=u.pen.visible=false;u.ry=Math.PI/2;j.position.set(-30,MEET.y,MEET.z)});mc.position.set(-30,2.5,MEET.z);mc.userData.ry=Math.PI/2;hero.userData.ry=-1.15;
-  innerWidth<innerHeight?shot([.1,5.6,9.6],[.1,2.0,-7],36,16.9,.4,1.2):shot([.2,4.7,4.4],[.2,2.75,-7],37,11.5,.6,1.2);cutTo();
-  ui('<button class="tool skip" id="skip">Skip</button>');$('skip').onclick=endOpening;snd.clap(.8)}
-function endOpening(){if(G.phase!=='opening')return;$('say').classList.remove('on');G.talkFor=0;seatAll();showSetup();cutTo()}
-const turn=(u,to,dt,k=7)=>{let d=(to-u.ry)%6.2832;if(d>3.1416)d-=6.2832;if(d<-3.1416)d+=6.2832;u.ry+=d*Math.min(1,dt*k)};
+/* ---------- SERVING: one press, and the competitor takes all three carafes to the judges ---------- */
+const CAST=()=>[...judges,headJudge];
+function seatAll(){hero.visible=mc.visible=false;CAST().forEach((j,i)=>{j.visible=true;j.position.set(i<3?-5.6+i*5.6:11.4,1.75,-14.1);j.rotation.y=0})}
+const cutTo=(from=0)=>{view.pos.copy(goal.pos);view.look.copy(goal.look);for(const q of['fov','ap','foc'])view[q]=goal[q];outQ.material.uniforms.fade.value=from};
 const wp=new THREE.Vector3(),wd=new THREE.Vector3(),iq=new THREE.Quaternion();
 /* Put one hand at a point in the room, with the fingers along dir. */
-function handAt(p,arm,x,y,z,dx,dz,roll,k,rest){wp.set(x,y,z);p.updateMatrixWorld(true);p.worldToLocal(wp);wd.set(dx,0,dz).applyQuaternion(iq.copy(p.quaternion).invert());v1.copy(rest).lerp(wp,k);v2.set(0,-1,.25).lerp(wd,k);arm.reach(v1,roll*k,v2)}
-const RESTL=new THREE.Vector3(-1.75,-4.7,.55),RESTR=new THREE.Vector3(1.75,-4.7,.55);
-function opening(t,dt){const T=G.open+=dt;let shake=0;
-  CAST().forEach((j,i)=>{const u=j.userData,a=FIRST+i*STEP,k=sstep(a-.3,a,T)*(1-sstep(a+HOLD-.15,a+HOLD+.1,T)),S=SPOTS[i];let walk=1,to=Math.PI/2;
-    if(T<a){const d=a-T;j.position.x=MEET.judge-5.2*Math.max(0,d-.2);j.position.z=MEET.z;walk=d>.3?1:0;to=d<.45?1.15:Math.PI/2}
-    else if(T<a+HOLD){j.position.x=MEET.judge;walk=0;to=1.15}
-    else{const p=clamp((T-a-HOLD)/(S[0]>0?1.3+S[0]*.11:1.5)),s=mix(p,sstep(0,1,p),.3),q=1-s,c=S[0]>0?-4.2:-3.6,ox=j.position.x,oz=j.position.z;j.position.x=q*q*MEET.judge+2*q*s*c+s*s*S[0];j.position.z=q*q*MEET.z+2*q*s*-13.4+s*s*S[1];walk=s<.98?1:0;to=walk?Math.atan2(j.position.x-ox,j.position.z-oz):S[0]>0?-.12:.12}
-    turn(u,to,dt,9);j.rotation.y=u.ry;j.position.y=MEET.y+(walk?Math.abs(Math.sin(t*7.5+i))*.13:Math.sin(t*1.3+i)*.02);j.rotation.z=walk*Math.sin(t*7.5+i)*.025;
-    const bob=Math.sin(T*15)*.13*k,sw=walk*Math.sin(t*7.5+i)*.5;handAt(j,u.arms[0],-.31,.95+bob,MEET.z+.27,1,0,Math.PI/2,k,wp2.copy(RESTL).setZ(.55+sw));u.arms[1].reach(v1.copy(RESTR).setZ(.55-sw),0,v2.set(0,-1,.25));
-    if(k>.02)shake=Math.max(shake,k),G.bob=bob;u.savour=false;u.talks=false;u.mood=k>.3||T>MCT?'happy':'';if(u.grip)u.grip.visible=false;if(i<3)u.arms[1].hand.visible=true;face(j,t,dt,0,.03-k*.06*Math.sin(T*9))});
-  // The competitor: shakes each hand, then turns to the audience side and waves
-  const h=hero.userData,mcIn=T>MCT-.4,wave=sstep(MCT+2.0,MCT+2.5,T)*(1-sstep(MCT+4.6,MCT+5.1,T));hero.position.set(MEET.hero,MEET.y+Math.sin(t*1.4)*.02,MEET.z);turn(h,mcIn?-.3:-1.15,dt,4);hero.rotation.y=h.ry;
-  if(shake>.02)handAt(hero,h.arms[0],.61,.95+(G.bob??0),MEET.z-.27,-1,0,Math.PI/2,shake,RESTL);else h.arms[0].reach(RESTL,0,v2.set(0,-1,.25));
-  v1.copy(RESTR).lerp(wp2.set(2.45+Math.sin(t*8)*.28*wave,.9,.9),wave);h.arms[1].reach(v1,0,v2.set(.1*Math.sin(t*8)*wave,mix(-1,1,wave),.25));h.mood=shake>.3||wave>.3?'happy':'';face(hero,t,dt,mcIn?-.25*(1-wave):0,.02);
-  // The MC
-  const m=mc.userData,mx=MEET.judge-.75-3.8*Math.max(0,MCT+.9-T),mw=T<MCT+.9;mc.position.set(mx,2.5+(mw?Math.abs(Math.sin(t*7.5))*.13:Math.sin(t*1.2)*.03),MEET.z);turn(m,mw?Math.PI/2:.32,dt,5);mc.rotation.y=m.ry;
-  const up=sstep(MCT+.7,MCT+1.2,T);v1.set(mix(-1.6,-.62,up),mix(-4.2,-.95,up),mix(.8,1.75,up));m.arms[0].reach(v1,0,v2.set(mix(0,.5,up),mix(-1,.55,up),mix(.3,.35,up)));m.mic.position.copy(m.arms[0].hand.position).add(v2.set(mix(0,.32,up),mix(-.2,.62,up),.32));m.mic.rotation.set(-.35*up,0,-.1*up);
-  const g=sstep(MCT+1.3,MCT+1.9,T)*(1-sstep(MCT+4.4,MCT+5,T));v1.copy(RESTR).lerp(wp2.set(1.05,-1.9+Math.sin(t*2.6)*.18,2.0),g);m.arms[1].reach(v1,0,v2.set(.5*g,mix(-1,.45,g),.5));m.talks=G.talkFor>0&&G.who==='MC';m.mood='';face(mc,t,dt,.1+.2*Math.sin(t*.9),.02);
-  if(T>MCT+1.1&&!G.said){G.said=1;say('MC',`Please welcome today’s competitor, ${esc(G.name)}! Three judges, three cups, ten minutes.`,4.6)}if(T>MCT+2&&G.said===1){G.said=2;snd.clap(1)}
-  if(T>ENDT)endOpening()}
-const wp2=new THREE.Vector3();
+function handAt(p,arm,x,y,z,dx,dy,dz,roll,k,rest){wp.set(x,y,z);p.updateMatrixWorld(true);p.worldToLocal(wp);wd.set(dx,dy,dz).applyQuaternion(iq.copy(p.quaternion).invert());v1.copy(rest).lerp(wp,k);v2.set(0,-1,.25).lerp(wd,k);arm.reach(v1,roll*k,v2)}
+const RESTL=new THREE.Vector3(-1.75,-4.7,.55),RESTR=new THREE.Vector3(1.75,-4.7,.55),SEG=3.1,HEROZ=-6.55,setDown=i=>v2.set(-6.35+i*5.6,TABLE-.05,-9.92);
+const allDone=()=>stations.every(s=>s.g.step==='done');
+function serveAll(){if(G.phase!=='play'||!allDone())return;endPour();snd.setPour(0,0);stations.forEach(s=>{const g=s.g;g.step='served';g.score=judgeCup(g);g.wait=(g.doneAt??G.clock)-G.clock;s.dripStop();s.drip.position.y=.45;s.hd.rotation.y=-2.64});
+  G.phase='serve';G.focus=-1;G.job={i:-1,t:0};$('hud').hidden=true;$('recipe').hidden=true;$('say').classList.remove('on');ui('<button class="tool skip" id="skip">Skip</button>');$('skip').onclick=()=>{stations.forEach((s,i)=>{s.car.position.copy(setDown(i)).sub(s.S.position);s.car.rotation.z=0;s.tip(0,0);s.setBrew(s.g.out*.55);judges[i].userData.cup.userData.coffee.visible=true});ribbon.visible=false;finish(false)};snd.clink()}
+function serveStep(t,dt){const o=G.job;o.t+=dt;const n=Math.min(3,Math.floor(o.t/SEG)),T=o.t-n*SEG,tall=innerWidth<innerHeight,h=hero.userData;
+  if(n!==o.i){o.i=n;ribbon.visible=false;hero.visible=true;const x=-5.6+n*5.6;
+    if(n<3)tall?shot([x+3.6,6.3,2.2],[x-1.0,.6,-10.2],36,14,.45):shot([x+5.0,5.7,.9],[x-1.35,1.2,-10.2],38,13.2,.55);else{tall?shot([.3,9.2,10.5],[.3,-.2,-13.6],37,25.5,.3):shot([2.4,5.6,2.2],[1.7,1.2,-13.6],43,16,.4)}cutTo(.25);if(n===3)judges.forEach(j=>{j.userData.act='write';j.userData.at=0})}
+  stations.forEach((s,i)=>{if(i>n)s.car.visible=false;else s.car.visible=true});
+  if(n<3){const s=stations[n],cup=judges[n].userData.cup,x=-5.6+n*5.6,w=1-sstep(0,.85,T),k=sstep(.7,1.35,T),back=sstep(2.62,2.95,T);
+    hero.position.set(x-3.0-2.4*w,2.5+Math.abs(Math.sin(T*7.5))*.12*sstep(0,.2,w),HEROZ);hero.rotation.y=Math.PI-.25-.35*w;h.mood=T>2.4?'happy':'';
+    const pour=sstep(1.35,1.7,T)*(1-sstep(2.2,2.5,T)),end=setDown(n);v1.set(hero.position.x+1.95,-.55,HEROZ-2.05);
+    s.car.position.lerpVectors(v1,end,k).sub(s.S.position);s.car.position.y+=.9*Math.sin(k*Math.PI)+pour*1.8;s.car.position.x+=pour*.15;s.car.rotation.z=-pour*1.05;
+    const left=s.g.out*(1-.45*sstep(1.6,2.25,T));s.tip(pour*1.05,left);if(pour<.01)s.setBrew(left);if(T>1.75)cup.userData.coffee.visible=true;
+    if(pour>.8&&T<2.32){v2.set(.55,1.47,0);v1.setFromMatrixPosition(cup.matrixWorld);s.car.updateWorldMatrix(true,false);v2.applyMatrix4(s.car.matrixWorld);ribbon.visible=true;const d=v2.y-v1.y-.15;ribbon.position.set(v2.x,v2.y-d/2,v2.z);ribbon.scale.set(1+.15*Math.sin(t*31),d,1);if(!o['p'+n]){o['p'+n]=1;snd.burst(700,.7,.09,0,1.4)}}else ribbon.visible=false;
+    // The near hand holds the handle all the way, then lets go
+    s.hd.updateWorldMatrix(true,false);v2.set(1.29,.92,0).applyMatrix4(s.hd.matrixWorld);handAt(hero,h.arms[0],v2.x-.02,v2.y-.36,v2.z+.4,.3,.15,-1,Math.PI/2,1-back,RESTL);h.arms[1].reach(v1.copy(RESTR).setZ(.55-.5*w*Math.sin(T*7.5)),0,v2.set(0,-1,.25));face(hero,t,dt,-.15,.12);if(T>2.5&&!o['c'+n]){o['c'+n]=1;snd.clink()}}
+  else{hero.position.set(-11.9,2.5+Math.sin(t*1.4)*.02,-9.6);hero.rotation.y=2.0;h.arms[0].reach(RESTL,0,v2.set(0,-1,.25));h.arms[1].reach(RESTR,0,v2.set(0,-1,.25));h.mood='';face(hero,t,dt,.1,.02);
+    judges.forEach((j,i)=>{if(T>.5+i*.3&&!o['s'+i]){o['s'+i]=1;j.userData.act='sip';j.userData.at=0;snd.clink()}});if(T>7.2)finish(false)}}
 
 /* ---------- SCREENS ---------- */
 const ui=(html)=>{$('ui').innerHTML=html;return $('ui')};
-const RECIPE=()=>`<table class="rec"><tr><td>Coffee</td><td>15g</td></tr><tr><td>Water</td><td>200°F</td></tr><tr><td>Grind</td><td>Coarse sea salt</td></tr><tr><td>0:00, bloom</td><td>to 45g</td></tr><tr><td>0:30</td><td>to 135g</td></tr><tr><td>1:10</td><td>to 225g</td></tr><tr><td>Drained by, ${DRIPPERS[G.dripper].name.toLowerCase()}</td><td>${fmtUp(DRIPPERS[G.dripper].finish)}</td></tr></table>`;
+const RECIPE=()=>`<table class="rec"><tr><td>Coffee</td><td>15g</td></tr><tr><td>Water</td><td>${RECIPES[G.recipe].temp}°F</td></tr><tr><td>Grind</td><td>${GRINDS[RECIPES[G.recipe].grind]}</td></tr>${TARGET.map((w,i)=>`<tr><td>${fmtUp(AT[i])}${i?RECIPES[G.recipe].slow===i?', slowly':'':', bloom'}</td><td>to ${w}g</td></tr>`).join('')}<tr><td>Drawdown time</td><td>${fmtUp(finishAt())}</td></tr></table>`;
+const STEPS=()=>`<div class="steps">${TARGET.map((w,i)=>`<div><small>${fmtUp(AT[i])}${RECIPES[G.recipe].slow===i?` to ${fmtUp(RECIPES[G.recipe].by)}`:''}</small><b>${w}g</b></div>`).join('')}<div class="dd"><small>Drawdown time</small><b>${fmtUp(finishAt())}</b></div></div>`;
 function showIntro(){G.phase='intro';resetStage();headJudge.visible=judges[2].visible=false;mc.visible=true;mc.position.set(11.2,2.5,-13.7);mc.rotation.set(0,-.4,0);G.round=1;$('hud').hidden=true;shot(...(innerWidth<innerHeight?[[10.0,5.0,-3.4],[11.0,2.3,-13.6]]:[[8.2,5.0,-4.4],[8.5,3.4,-13.6]]),36,9.9,.8,1.1);
-  ui(`<form class="intro" id="intro"><h1>Brew<br>Competition</h1><p>Three pour-overs, three judges, ten minutes. Make the same great cup three times.</p><label for="who">Competitor name</label><div class="who"><input id="who" name="nickname" maxlength="18" autocomplete="nickname" autocapitalize="words" spellcheck="false" placeholder="Your name" value="${esc(String(store.get('name','')))}"><button class="go" id="go">Take the stage</button></div></form>`);
-  $('intro').onsubmit=e=>{e.preventDefault();const n=$('who').value.replace(/\s+/g,' ').trim();G.name=n||'You';if(n)store.set('name',n);$('who').blur();snd.start();snd.beep();showOpening()}}
+  ui(`<form class="intro" id="intro"><h1><small>Coffee Sport:</small> Brewers Open</h1><p>Make the same great cup three times</p><label for="who">Competitor name</label><div class="who"><input id="who" name="nickname" maxlength="18" autocomplete="nickname" autocapitalize="words" spellcheck="false" placeholder="Your name" value="${esc(String(store.get('name','')))}"><button class="go" id="go">Enter</button></div></form>`);
+  $('intro').onsubmit=e=>{e.preventDefault();const n=$('who').value.replace(/\s+/g,' ').trim();G.name=n||'You';if(n)store.set('name',n);$('who').blur();snd.start();snd.beep();showSetup()}}
 function showSetup(){G.phase='setup';seatAll();reframe=()=>innerWidth<innerHeight?above([-6.5,1.7,.2],7.9,4.1,[.05,.3,.95],38,.4):beside([-6.65,1.75,.3],7.5,[.06,.34,.93],38,.45);const pick=(k,o)=>Object.entries(o).map(([id,v])=>`<button data-k="${k}" data-v="${id}" aria-pressed="${G[k]===id}">${v.name}<small>${v.blurb??v.note}</small></button>`).join('');
-  ui(`<div class="modal sit"><div class="sheet"><h2>Choose your coffee and brewer</h2><h3>Coffee</h3><div class="pick">${pick('coffee',COFFEES)}</div><p class="note" data-n="coffee"></p><h3>Brewer</h3><div class="pick">${pick('dripper',DRIPPERS)}</div><p class="note" data-n="dripper"></p><button class="go" id="go">Next: calibrate</button></div></div>`);
+  ui(`<div class="modal sit"><div class="sheet"><h2>Choose your coffee and brewer</h2><h3>Coffee</h3><div class="pick">${pick('coffee',COFFEES)}</div><p class="note" data-n="coffee"></p><h3>Brewer</h3><div class="pick">${pick('dripper',DRIPPERS)}</div><p class="note" data-n="dripper"></p><button class="go" id="go">Take The Stage</button></div></div>`);
   $('ui').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{G[b.dataset.k]=b.dataset.v;snd.beep();$('ui').querySelectorAll(`[data-k=${b.dataset.k}]`).forEach(x=>x.setAttribute('aria-pressed',x===b));if(b.dataset.k==='dripper')stations.forEach(s=>s.build(G.dripper)),stations.forEach(s=>s.setBed(0,0));else labelBag()});const notes=()=>{$('ui').querySelector('[data-n=coffee]').textContent=COFFEES[G.coffee].blurb;$('ui').querySelector('[data-n=dripper]').textContent=DRIPPERS[G.dripper].note};notes();reframe();$('ui').querySelectorAll('[data-k]').forEach(b=>b.addEventListener('click',notes));$('go').onclick=showCalibrate}
-const GRINDS=['Espresso fine','Table salt','Kosher salt','Coarse sea salt','Cracked pepper'];
-function showCalibrate(){reframe=()=>innerWidth<innerHeight?above([8.35,1.25,1.5],5.7,3.6,[-.1,.32,.94],38,.5):beside([8.45,1.35,1.5],5.6,[-.12,.36,.93],36,.5);ui(`<div class="modal sit"><div class="sheet"><h2>Set your water and grind</h2><p>Bring the kettle to 200°F and the grind to coarse sea salt.</p><h3>Recipe for each cup</h3>${RECIPE()}<div class="dials"><div class="dial" id="d1"><label for="r1">Water</label><output></output><input id="r1" type="range" min="185" max="212" value="190"></div><div class="dial" id="d2"><label for="r2">Grind</label><output></output><input id="r2" type="range" min="0" max="4" value="1"></div></div><button class="go" id="go" disabled>Call time</button></div></div>`);
-  const was={};reframe();const up=()=>{const a=+$('r1').value,b=+$('r2').value;$('d1').querySelector('output').textContent=a+'°F';$('d2').querySelector('output').textContent=GRINDS[b];$('d1').classList.toggle('ok',a===200);$('d2').classList.toggle('ok',b===3);kettle.userData.temp(a);const ok=a===200&&b===3;$('go').disabled=!ok;for(const[id,good]of[['d1',a===200],['d2',b===3]]){if(good&&!was[id])snd.tone(1320,.16,.06);was[id]=good}};$('r1').oninput=$('r2').oninput=up;up();$('go').onclick=begin}
-function place(t){return G.round===1?(t>=68?'You’re through to the Final':'A good first showing'):t>=84?'Brew Champion':t>=74?'Second place':t>=62?'Third place':'Finalist'}
+function showCalibrate(){reframe=()=>innerWidth<innerHeight?above([8.35,1.25,1.5],5.7,3.6,[-.1,.32,.94],38,.5):beside([8.45,1.35,1.5],5.6,[-.12,.36,.93],36,.5);ui(`<div class="modal sit"><div class="sheet"><h2>Recipe, water and grind</h2><p class="one">You’ll use one recipe for every cup in the competition.</p><div class="pick rp">${Object.entries(RECIPES).map(([id,v])=>`<button data-r="${id}">${v.name}<small>${v.note}</small></button>`).join('')}</div><div id="steps"></div><p class="aim" id="aim"></p><div class="dials"><div class="dial" id="d1"><label for="r1">Water</label><output></output><input id="r1" type="range" min="185" max="212" value="190"></div><div class="dial" id="d2"><label for="r2">Grind</label><output></output><input id="r2" type="range" min="0" max="3" value="0"></div></div><button class="go" id="go" disabled>Call time</button></div></div>`);
+  const was={},choose=()=>{setRecipe();const R=RECIPES[G.recipe];$('steps').innerHTML=STEPS();$('aim').textContent=`Water at ${R.temp}°F, ground like ${GRINDS[R.grind].toLowerCase()}`;$('ui').querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===G.recipe))};choose();$('ui').querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{G.recipe=b.dataset.r;snd.beep();choose();up()});reframe();const up=()=>{const a=+$('r1').value,b=+$('r2').value,R=RECIPES[G.recipe],A=a===R.temp,B=b===R.grind;$('d1').querySelector('output').textContent=a+'°F';$('d2').querySelector('output').textContent=GRINDS[b];$('d1').classList.toggle('ok',A);$('d2').classList.toggle('ok',B);kettle.userData.temp(a);const ok=A&&B;$('go').disabled=!ok;for(const[id,good]of[['d1',A],['d2',B]]){if(good&&!was[id])snd.tone(1320,.16,.06);was[id]=good}};$('r1').oninput=$('r2').oninput=up;up();$('go').onclick=begin}
+function place(t){return G.round===1?(t>=68?'You’re through to the Final':'A good first showing'):t>=84?'Brewers Open Champion':t>=74?'Second place':t>=62?'Third place':'Finalist'}
 /* The clock has stopped: tell the judges what they are tasting. */
 function showDescribe(){const cups=stations.map(s=>s.g).filter(g=>g.step==='served'),sh=cups.filter(c=>c.score.taste==='sour').length,lg=cups.filter(c=>c.score.taste==='bitter').length,of=n=>n===cups.length?(n===1?'Your cup':n===2?'Both cups':'All your cups'):n===1?'One cup':n+' cups';
   const hint=[sh&&`${of(sh)} ran fast, so look for something sharper.`,lg&&`${of(lg)} ran long, so look for something darker.`].filter(Boolean).join(' ')||'Your cups brewed close to the recipe, so trust the notes on the bag.',opts=[...COFFEES[G.coffee].notes,...FAST,...LONG].sort((a,b)=>a.localeCompare(b));
@@ -719,10 +730,10 @@ function showDescribe(){const cups=stations.map(s=>s.g).filter(g=>g.step==='serv
 function showScore(){const r=G.result,on=G.round===1&&r.total>=68,rows=[...CATS,['notes','Flavor notes'],['service','Customer service']],who=esc(G.name||'You');
   const top=rows.map(([k])=>r.cats[k]),mx=Math.max(...top),mn=Math.min(...top);
   const row=(n,f)=>`<tr><td>${n}</td>${r.cups.map(c=>`<td>${c?f(c):'–'}</td>`).join('')}</tr>`;
-  ui(`<div class="modal"><div class="sheet score"><h2>${place(r.total)}</h2><div class="total"><strong>${r.total}</strong><span>out of 100, ${who}${r.timeout?`<br>The clock ran out with ${r.done} of 3 cups served.`:''}</span></div>
+  ui(`<div class="modal"><div class="sheet score"><h2>${place(r.total)}</h2><div class="total"><strong>${r.total}</strong><span>out of 100, ${who}${r.timeout?`<br>The clock ran out before the cups were served.`:''}</span></div>
   <div class="bars">${rows.map(([k,n])=>`<div class="${r.cats[k]===mx?'hi':r.cats[k]===mn&&mn<90?'lo':''}"><span>${n}</span><i><b style="width:${r.cats[k]}%"></b></i><em>${r.cats[k]}</em></div>`).join('')}</div>
-  <h3>What the judges said</h3><div class="quotes">${r.cups.map((c,i)=>`<q><b>Judge ${i+1}</b>${judgeSays(c,i)}</q>`).join('')}<q><b>Head Judge</b>${headSays(r,who)}</q></div>
-  <details><summary>Brew log</summary><table><tr><th>Target</th><th>Cup 1</th><th>Cup 2</th><th>Cup 3</th></tr>${TARGET.map((t,i)=>row(`${t}g at ${fmtUp(AT[i])}`,c=>c.pours[i]?`${Math.round(c.pours[i].weight)}g, ${fmtUp(c.pours[i].start)}`:'missed')).join('')}${row(`Drained by ${fmtUp(DRIPPERS[G.dripper].finish)}`,c=>fmtUp(c.t))}${row('Even pour',c=>Math.round(c.score.ev*100)+'%')}${row('Cup score',c=>`<b>${c.score.total}</b>`)}</table><p>Consistency ${r.con}%.${r.peek?' No recipe card, +2.':''}</p></details>
+  <h3>The judges’ notes</h3><div class="quotes">${r.cups.map((c,i)=>`<q><b>Judge ${i+1}</b>${judgeSays(c,i)}</q>`).join('')}<q><b>Head Judge</b>${headSays(r,who)}</q></div>
+  <details><summary>Brew log</summary><table><tr><th>Target</th><th>Cup 1</th><th>Cup 2</th><th>Cup 3</th></tr>${TARGET.map((t,i)=>row(`${t}g at ${fmtUp(AT[i])}`,c=>c.pours[i]?`${Math.round(c.pours[i].weight)}g, ${fmtUp(c.pours[i].start)}`:'missed')).join('')}${row(`Drawdown time ${fmtUp(finishAt())}`,c=>fmtUp(c.t))}${row('Even pour',c=>Math.round(c.score.ev*100)+'%')}${row('Cup score',c=>`<b>${c.score.total}</b>`)}</table><p>Consistency ${r.con}%.${r.peek?' No recipe card, +2.':''}</p></details>
   <button class="go" id="go">${on?'Start the Final':'See the leaderboard'}</button></div></div>`);
   $('say').classList.remove('on');$('go').onclick=()=>{if(on){G.round=2;begin()}else showBoard()}}
 function showBoard(){const{full,rank,total}=G.result,me=full[rank];let show=full.slice(0,8);if(rank>7)show=[...full.slice(0,7),me];
@@ -731,46 +742,59 @@ function showBoard(){const{full,rank,total}=G.result,me=full[rank];let show=full
 
 /* ---------- HUD ---------- */
 $('cards').innerHTML=[1,2,3].map(i=>`<button class="card" data-i="${i-1}"><b>Cup ${i}</b><span class="st"></span><span class="n t">0:00</span><span class="n g">0g</span></button>`).join('');const cards=[...document.querySelectorAll('.card')];
-cards.forEach((c,i)=>c.onclick=()=>{snd.start();const s=stations[i].g.step;if(G.focus===i){if(s==='empty')dose(i);else if(s==='done')serve(i)}else focus(i)});
+cards.forEach((c,i)=>c.onclick=()=>{snd.start();const s=stations[i].g.step;if(G.focus===i){if(s==='empty')dose(i)}else focus(i)});
 $('cardBtn').onclick=()=>{G.cardOpen=!G.cardOpen;if(G.cardOpen)G.peeked=true;$('recipe').innerHTML='<b>Recipe card</b>'+RECIPE();$('recipe').hidden=!G.cardOpen};
 $('mute').onclick=()=>{snd.on=!snd.on;if(snd.out)snd.out.gain.value=snd.on?.8:0;$('mute').textContent=snd.on?'Sound on':'Sound off'};
 const nextPour=g=>{const n=g.pours.length;return !n?0:G.pouring||g.t-g.last<=9?n-1:n};
-/* What to do right now, for the cup in front of you. Returns the hint and its colour. */
+/* Which other cup would a calm competitor go to now? Dose everything, then keep the pours going round. */
+function goTo(i,left=1e9){const at=k=>stations.findIndex((s,j)=>j!==i&&s.g.step===k),e=at('empty');if(e>=0)return e;const r=at('ready'),me=stations[i]?.g;if(r>=0&&left>5&&!(RECIPES[G.recipe].slow&&me?.step==='brew'&&!me.allPoured))return r;
+  let b=-1,m=left-4;stations.forEach((s,j)=>{const g=s.g,n=g.pours.length;if(j!==i&&g.step==='brew'&&n<TARGET.length&&AT[n]-g.t<m){m=AT[n]-g.t;b=j}});return b}
+/* What to do right now, for the cup in front of you. Returns the hint, its colour and the cup to go to. */
 const EDGE=8; // the same margin the judges forgive
-function coach(g){const n=g.pours.length,w=g.poured,T=TARGET[n-1],k=TARGET.findIndex((t,i)=>i>=n&&t>w+EDGE);
-  if(G.pouring){if(w<T-5)return[`Let go at ${T}g`,''];if(w>T+EDGE)return[`Stop! That’s past ${T}g`,'bad'];if(!g.rang?.[n]){(g.rang??={})[n]=1;snd.tone(988,.18,.06,'triangle')}return[n<3?`Good! Let go, then wait until ${fmtUp(AT[n])}`:'Good! Let go','good']}
-  if(n<3&&k<0||w>TARGET[2]+EDGE)return[`That’s plenty of water. Drains in ${fmtUp(g.left??0)}`,g.allPoured?'':'bad'];
-  if(w<T-EDGE&&g.t-g.last<=9)return[`A little more, to ${T}g`,''];
-  if(n===3){const o=stations.some(s=>s.g.step==='empty'||s.g!==g&&['ready','brew'].includes(s.g.step));return[`${w<T-EDGE?'':'Good! '}Drains in ${fmtUp(g.left??0)}. ${o?'Go to another cup while you wait.':'Then serve it.'}`,w<T-EDGE?'':'good']}
-  const left=AT[n]-g.t;if(left<=0)return[`Pour now, to ${TARGET[k]}g`,'now'];if(left<=10)return[`Get ready. Pour to ${TARGET[k]}g in ${Math.ceil(left/SPEED)}`,''];
-  const hit=Math.abs(w-T)<=EDGE;return[`${hit?'Good! Now wait':w>T?'A bit over. Wait':'Wait'} until ${fmtUp(AT[n])}, then pour to ${TARGET[k]}g`,hit?'good':'']}
-function hud(){if(G.phase!=='play')return;$('time').textContent=fmt(G.clock);$('round').textContent=G.round===1?'Round 1':'The Final';$('clock').classList.toggle('low',G.clock<60);
-  cards.forEach((c,i)=>{const g=stations[i].g,dr=g.step==='brew'&&g.allPoured;if(dr)g.left=drainLeft(g.bed,flowK(stations[i]));c.classList.toggle('drain',dr);const n=nextPour(g),due=g.step==='brew'&&n<3&&n>0&&g.t>AT[n]-6&&g.t-g.last>9;c.classList.toggle('on',i===G.focus);c.classList.toggle('hot',due||g.step==='done');c.querySelector('.st').textContent={empty:'Empty',dosing:'Adding',ready:'Ready',brew:dr?`Drains in ${fmtUp(g.left)}`:'Brewing',done:'Ready to serve',served:'Served'}[g.step];c.querySelector('.t').textContent=fmtUp(g.t);c.querySelector('.g').textContent=Math.round(g.poured)+'g'});
-  const g=stations[G.focus]?.g;let q='Choose a cup',tone='';if(g){q={empty:'Tap the brewer to add coffee',dosing:'Adding 15g',ready:'Hold and circle to pour. Let go at 45g.',done:'Tap to serve',served:G.served<3?'Served. Choose your next cup.':''}[g.step]??'';if(g.step==='brew')[q,tone]=coach(g)}
-  $('cue').className='cue '+tone;$('cards').style.opacity=G.cut>0?0:1;$('cue').textContent=G.cut>0?'':q;const gg=$('gauge');gg.style.visibility=g&&['ready','brew'].includes(g.step)?'visible':'hidden';gg.style.display=g?'':'none';gg.firstElementChild.style.width=clamp((g?.poured??0)/250)*100+'%';gg.className='gauge '+tone;if(!gg.dataset.c){gg.dataset.c=1;TARGET.forEach(t=>gg.insertAdjacentHTML('beforeend',`<span style="left:${t/2.5}%"><em>${t}</em></span>`))}}
+function coach(g){const N=TARGET.length,n=g.pours.length,w=g.poured,T=TARGET[n-1],k=TARGET.findIndex((t,i)=>i>=n&&t>w+EDGE),me=G.focus;
+  if(G.pouring){if(w<T-5)return[RECIPES[G.recipe].slow===n-1?`Slow and steady. Let go at ${T}g`:`Let go at ${T}g`,''];if(w>T+EDGE)return[`Stop! That’s past ${T}g`,'bad'];if(!g.rang?.[n]){(g.rang??={})[n]=1;snd.tone(988,.18,.06,'triangle')}return['Good! Let go','good']}
+  if(w<T-EDGE&&(g.t-g.last<=9||n===N&&!g.allPoured))return[`A little more, to ${T}g`,''];
+  const ok=Math.abs(w-T)<=EDGE,good=ok?'Good! ':'',tone=ok?'good':'';
+  if(G.rush)return['All poured. Speeding through the drawdown',''];
+  if(n<N&&k<0||w>TARGET[N-1]+EDGE){const o=goTo(me);return[`That’s plenty of water here. ${o>=0?`Go to cup ${o+1}`:`Drains in ${fmtUp(g.left??0)}`}`,g.allPoured?'':'bad',o]}
+  if(n===N){const o=goTo(me);return[`${good}${o>=0?`This one can drain. Go to cup ${o+1}`:`Drains in ${fmtUp(g.left??0)}`}`,tone,o]}
+  const left=AT[n]-g.t;if(left<=0)return[`Pour now, to ${TARGET[k]}g`,'now'];const o=goTo(me,left);
+  if(o>=0)return[`${good}Next pour here at ${fmtUp(AT[n])}. Go to cup ${o+1}`,tone,o];if(left<=10)return[`Get ready. Pour to ${TARGET[k]}g in ${Math.ceil(left/SPEED)}`,''];
+  return[`${ok?'Good! Now wait':w>T?'A bit over. Wait':'Wait'} until ${fmtUp(AT[n])}, then pour to ${TARGET[k]}g`,tone]}
+function hud(){if(G.phase!=='play')return;const N=TARGET.length,all=allDone();$('time').textContent=fmt(G.clock);$('round').textContent=G.round===1?'Round 1':'The Final';$('clock').classList.toggle('low',G.clock<60);
+  stations.forEach(s=>{const g=s.g;if(g.step==='brew'&&g.allPoured)g.left=drainLeft(g.bed,flowK(s))});
+  const g=stations[G.focus]?.g;let q=all?'All three cups are brewed':'Choose a cup',tone=all?'good':'',next=-1;
+  if(g&&!all){if(g.step==='brew')[q,tone,next=-1]=coach(g);else{const o=goTo(G.focus),e=o>=0&&stations[o].g.step==='empty';
+    if(g.step==='empty')q='Tap the brewer to add coffee';else if(g.step==='dosing')q='Adding 15g';else if(g.step==='ready'){q=e?`Dosed. Go to cup ${o+1}, or hold and circle to pour here`:`Hold and circle to pour. Let go at ${TARGET[0]}g`;if(e)next=o}else{q=o>=0?`This cup is ready. Go to cup ${o+1}`:'This cup is ready. The others are still draining';next=o}}}
+  cards.forEach((c,i)=>{const g=stations[i].g,dr=g.step==='brew'&&g.allPoured;c.classList.toggle('drain',dr);const n=nextPour(g),due=g.step==='brew'&&n<N&&n>0&&g.t>AT[n]-6&&g.t-g.last>9;c.classList.toggle('on',i===G.focus);c.classList.toggle('hot',due||i===next);c.querySelector('.st').textContent={empty:'Empty',dosing:'Adding',ready:'Dosed',brew:dr?`Drains in ${fmtUp(g.left)}`:n>0&&n<N&&g.t-g.last>2?`Pour at ${fmtUp(AT[Math.min(N-1,g.pours.length)])}`:'Brewing',done:'Brewed',served:'Served'}[g.step];c.querySelector('.t').textContent=fmtUp(g.t);c.querySelector('.g').textContent=Math.round(g.poured)+'g'});
+  $('serve').hidden=!all;$('cue').className='cue '+tone;$('cue').textContent=q;const gg=$('gauge');gg.style.visibility=g&&['ready','brew'].includes(g.step)?'visible':'hidden';gg.style.display=g?'':'none';gg.firstElementChild.style.width=clamp((g?.poured??0)/gMax())*100+'%';gg.className='gauge '+tone}
+$('serve').onclick=()=>serveAll();
 
 /* ---------- INPUT: one finger, one mouse button, or the keyboard ---------- */
 const ray=new THREE.Raycaster(),plane=new THREE.Plane(new THREE.Vector3(0,1,0),0),hit=new THREE.Vector3(),ptr=new THREE.Vector2();let touch=null;
 const cast=e=>{ptr.set(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2);ray.setFromCamera(ptr,cam)};
 function aimAt(e){const s=stations[G.focus];if(!s)return;if(touch){G.aim.x=clamp((e.clientX-touch.x)/70,-1,1);G.aim.y=clamp((e.clientY-touch.y)/70,-1,1)}else{plane.constant=-s.surfaceY;cast(e);if(ray.ray.intersectPlane(plane,hit)){G.aim.x=(hit.x-s.S.position.x)/s.surfaceR;G.aim.y=(hit.z-s.S.position.z+.15)/s.surfaceR}}const l=Math.hypot(G.aim.x,G.aim.y);if(l>.82){G.aim.x*=.82/l;G.aim.y*=.82/l}}
-canvas.addEventListener('pointerdown',e=>{if(G.phase!=='play'||G.cut>0)return;snd.start();cast(e);let k=-1;const h=ray.intersectObjects([...stations.map(s=>s.S),dosing],true)[0];if(h){let o=h.object;while(o.parent&&o!==dosing&&!stations.some(s=>s.S===o))o=o.parent;if(o===dosing){const i=G.focus>=0?G.focus:stations.findIndex(s=>s.g.step==='empty');if(i>=0){focus(i);dose(i)}return}k=stations.findIndex(s=>s.S===o)}
-  if(k>=0&&k!==G.focus){focus(k);return}if(G.focus<0)return;const st=stations[G.focus].g.step;if(st==='empty'&&k>=0)dose(G.focus);else if(st==='done'&&k>=0)serve(G.focus);else if(st==='ready'||st==='brew'){canvas.setPointerCapture(e.pointerId);touch=e.pointerType==='touch'?{x:e.clientX,y:e.clientY}:null;aimAt(e);startPour()}});
+canvas.addEventListener('pointerdown',e=>{if(G.phase!=='play')return;snd.start();cast(e);let k=-1;const h=ray.intersectObjects([...stations.map(s=>s.S),dosing],true)[0];if(h){let o=h.object;while(o.parent&&o!==dosing&&!stations.some(s=>s.S===o))o=o.parent;if(o===dosing){const i=G.focus>=0?G.focus:stations.findIndex(s=>s.g.step==='empty');if(i>=0){focus(i);dose(i)}return}k=stations.findIndex(s=>s.S===o)}
+  if(k>=0&&k!==G.focus){focus(k);return}if(G.focus<0)return;const st=stations[G.focus].g.step;if(st==='empty'&&k>=0)dose(G.focus);else if(st==='ready'||st==='brew'){canvas.setPointerCapture(e.pointerId);touch=e.pointerType==='touch'?{x:e.clientX,y:e.clientY}:null;aimAt(e);startPour()}});
 canvas.addEventListener('pointermove',aimAt);for(const n of['pointerup','pointercancel'])addEventListener(n,()=>{touch=null;endPour()});addEventListener('blur',endPour);canvas.addEventListener('contextmenu',e=>e.preventDefault());
-const keys=new Set();addEventListener('keydown',e=>{if(G.phase!=='play')return;const k=e.key.toLowerCase();if('123'.includes(k))focus(+k-1);else if(k==='d'&&G.focus>=0)dose(G.focus);else if(k==='s'&&G.focus>=0)serve(G.focus);else if(k==='escape')focus(-1);else if(k===' '&&!e.repeat){e.preventDefault();document.activeElement?.blur();startPour()}else if(k.startsWith('arrow')){e.preventDefault();keys.add(k)}});addEventListener('keyup',e=>{keys.delete(e.key.toLowerCase());if(e.key===' ')endPour()});
+const keys=new Set();addEventListener('keydown',e=>{if(G.phase!=='play')return;const k=e.key.toLowerCase();if('123'.includes(k))focus(+k-1);else if(k==='d'&&G.focus>=0)dose(G.focus);else if(k==='s')serveAll();else if(k==='escape')focus(-1);else if(k===' '&&!e.repeat){e.preventDefault();document.activeElement?.blur();startPour()}else if(k.startsWith('arrow')){e.preventDefault();keys.add(k)}});addEventListener('keyup',e=>{keys.delete(e.key.toLowerCase());if(e.key===' ')endPour()});
 addEventListener('resize',resize);
 
 /* ---------- SIMULATION AND ANIMATION ---------- */
 const v1=new THREE.Vector3(),v2=new THREE.Vector3(),q1=new THREE.Quaternion(),q2=new THREE.Quaternion(),eul=new THREE.Euler(),m4=new THREE.Matrix4();let pi=0,pourMix=0;
 function puff(x,y,z,s,a,up=.8){const p=puffs[pi++%puffs.length];p.position.set(x,y,z);Object.assign(p.userData,{life:0,s,a,up,dx:(Math.random()-.5)*.25});p.material.rotation=Math.random()*6}
 let t0=0;const flowK=s=>s.D.k*(1+s.D.touch*.22*(1-(s.g.even??1)));
-function brewStep(dt){const sim=dt*SPEED;if(G.cut<=0){const was=G.clock;G.clock-=sim;if(G.clock<30&&Math.ceil(was/4)!==Math.ceil(G.clock/4))snd.tone(1100,.05,.09,'square');if(G.clock<=0){G.clock=0;finish(true);return}}
+function brewStep(dt){
+  // Once every cup is poured there is nothing left to do but wait, so the wait runs fast
+  G.rush=!G.pouring&&G.flow<.01&&stations.every(s=>s.g.step==='done'||s.g.step==='brew'&&s.g.allPoured&&s.g.t-s.g.last>9)&&!allDone();if(allDone()&&!G.ready){G.ready=true;focus(-1)}
+  const sim=dt*(G.rush?RUSH:SPEED);{const was=G.clock;G.clock-=sim;if(G.clock<30&&Math.ceil(was/SPEED)!==Math.ceil(G.clock/SPEED))snd.tone(1100,.05,.09,'square');if(G.clock<=0){G.clock=0;finish(true);return}}
   // Kettle: how far it is tipped sets the inlet; the jet solver decides what lands and when
-  G.flow+=((G.pouring&&kettle.userData.there?1:0)-G.flow)*(1-Math.exp(-dt*(G.pouring?7:32)));if(G.flow<.01&&!G.pouring)G.flow=0;
-  if(G.jet!==G.focus){JET.clear();G.jet=G.focus}const F=stations[G.focus],wet=F?JET.step(G.flow,Math.max(.3,G.fall??1),dt):0;G.wet=wet;
-  stations.forEach((s,i)=>{const g=s.g;if(g.step==='brew'&&G.cut<=0){g.t+=sim;let w=0;if(i===G.focus&&wet>.002&&g.pours.length){w=wet*FLOW*dt;g.poured+=w;const p=g.pours.at(-1);p.weight=g.poured;p.end=g.t;if(wet>.05)g.last=g.t;const r=Math.hypot(G.aim.x,G.aim.y);if(r>.22&&G.pouring)g.cover?.add(Math.floor((Math.atan2(G.aim.y,G.aim.x)/6.2832+.5)*9.999));s.wetAt(G.aim.x,-G.aim.y,dt*3.2*wet)}
-      g.out+=seep(g.bed,w,sim,flowK(s));g.free=g.bed.pond;s.dripStep(g.bed.q,g.t/SPEED,dt);
-      if(drained(g.bed)&&!G.pouring&&(g.pours.length===3||g.t-g.last>70)&&g.t-g.last>6){g.step='done';g.allPoured=true;g.doneAt=G.clock;snd.tone(1320,.14,.07);snd.tone(1760,.22,.07,'sine',.12)}
-      const soak=clamp(g.poured/45);if(soak>.4)s.wetAt(0,0,dt*.12*soak)}else if(g.step==='done'&&G.cut<=0){g.bed.q*=Math.exp(-dt*.8);s.dripStep(g.bed.q,t0+=dt,dt)}
+  G.flow+=((G.pouring&&kettle.userData.there?flowOf(stations[G.focus].g.pours.length-1):0)-G.flow)*(1-Math.exp(-dt*(G.pouring?7:32)));if(G.flow<.01&&!G.pouring)G.flow=0;
+  if(G.jet!==G.focus){JET.clear();G.flow=0;G.jet=G.focus}const F=stations[G.focus],wet=F?JET.step(G.flow,Math.max(.3,G.fall??1),dt):0;G.wet=wet;
+  stations.forEach((s,i)=>{const g=s.g;if(g.step==='brew'){g.t+=sim;if(g.pours.length===TARGET.length&&!G.pouring&&g.t-g.last>25)g.allPoured=true;let w=0;if(i===G.focus&&wet>.002&&g.pours.length){w=wet*FLOW*dt;g.poured+=w;const p=g.pours.at(-1);p.weight=g.poured;p.end=g.t;if(wet>.05)g.last=g.t;const r=Math.hypot(G.aim.x,G.aim.y);if(r>.22&&G.pouring)g.cover?.add(Math.floor((Math.atan2(G.aim.y,G.aim.x)/6.2832+.5)*9.999));s.wetAt(G.aim.x,-G.aim.y,dt*3.2*wet)}
+      g.out+=seep(g.bed,w,sim,flowK(s));g.free=g.bed.pond;g.rt+=dt;s.dripStep(g.bed.q,g.rt,dt);
+      if(drained(g.bed)&&!(G.pouring&&i===G.focus)&&(g.pours.length===TARGET.length||g.t-g.last>100)&&g.t-g.last>6){g.step='done';g.allPoured=true;g.doneAt=G.clock;snd.tone(1320,.14,.07);snd.tone(1760,.22,.07,'sine',.12)}
+      const soak=clamp(g.poured/45);if(soak>.4)s.wetAt(0,0,dt*.12*soak)}else if(g.step==='done'){g.bed.q*=Math.exp(-dt*.8);s.dripStep(g.bed.q,t0+=dt,dt)}
     s.setBrew(g.out);s.setBed(g.dose,g.free??0)})}
 function animate(t,dt){
   if(G.phase==='play')brewStep(dt);
@@ -781,7 +805,7 @@ function animate(t,dt){
     if(s.water.visible)s.ripple(G.aim.x,-G.aim.y,i===G.focus&&G.phase==='play'?Math.min(1,G.wet??0):0,t,dt);
     if(g.step==='brew'&&Math.random()<dt*5)puff(s.S.position.x+(Math.random()-.5)*.8,s.surfaceY+.2,s.S.position.z-.15,.9,.16)});
   // Kettle: glides over the brewer, tips, and follows your circles
-  const near=F&&['ready','brew'].includes(F.g.step)&&G.cut<=0&&(G.pouring||G.flow>.05||F.g.step==='ready'||(F.g.pours.length<3));pourMix+=((near?1:0)-pourMix)*(1-Math.exp(-dt*5));const tip=kettle.userData.tip;
+  const near=F&&['ready','brew'].includes(F.g.step)&&(G.pouring||G.flow>.05||F.g.step==='ready'||(F.g.pours.length<TARGET.length));pourMix+=((near?1:0)-pourMix)*(1-Math.exp(-dt*5));const tip=kettle.userData.tip;
   eul.set(0,.5,0);q1.setFromEuler(eul);eul.set(0,kettleYaw(),.1+.34*G.flow,'YXZ');q2.setFromEuler(eul);kettle.quaternion.slerpQuaternions(q1,q2,sstep(0,1,pourMix));
   if(F){const s=F,ax=G.aim.x*s.surfaceR*(near?1:0),az=G.aim.y*s.surfaceR;v1.set(s.S.position.x+ax+.05,3.85+(1-G.flow)*.18,s.S.position.z-.15+az);v2.copy(tip).applyQuaternion(kettle.quaternion);v1.sub(v2);if(!near)v1.copy(kettle.userData.home)}else v1.copy(kettle.userData.home);
   // Lifts straight up, crosses above the brewers, then comes straight down beside the cup
@@ -792,26 +816,17 @@ function animate(t,dt){
   // Dosing cup and falling grounds
   const J=dosing.userData.job;if(J){J.t+=dt;const s=stations[J.i],T=J.t,k=sstep(0,.45,T)*(1-sstep(1.25,1.75,T));v1.set(s.S.position.x-1.04,3.74,s.S.position.z-.1);dosing.position.lerpVectors(dosing.userData.home,v1,k);dosing.position.y=3.78*sstep(0,.85,Math.hypot(dosing.position.x-dosing.userData.home.x,dosing.position.z-dosing.userData.home.z));dosing.rotation.z=-1.95*sstep(.4,.7,T)*(1-sstep(1.15,1.4,T));dosing.userData.grounds.visible=T<.8||T>1.5;grains.visible=true;s.g.dose=sstep(.6,1.2,T);
     if(T>.5&&T<1.1)for(let i=0;i<7;i++){const g=grains.userData[(J.n=(J.n??0)+1)%160];g.p.set(s.S.position.x-.12+Math.random()*.25,3.45,s.S.position.z-.1+(Math.random()-.5)*.35);g.v.set((Math.random()-.3)*.7,-1,(Math.random()-.5)*.5)}if(T>1.05&&s.g.step==='dosing'){s.g.step='ready';hud()}
-    grains.userData.forEach((g,i)=>{g.v.y-=22*dt;g.p.addScaledVector(g.v,dt);if(g.p.y<2.3)g.p.y=-50;m4.makeTranslation(g.p.x,g.p.y,g.p.z);grains.setMatrixAt(i,m4)});grains.instanceMatrix.needsUpdate=true;if(T>1.8){dosing.userData.job=null;grains.visible=false}}
-  // Serving: the carafe crosses to the judge, pours, and the judge tastes
-  if(G.cut>0){G.cut-=dt;const o=G.job;o.t+=dt;const s=stations[o.i],T=o.t,j=judges[o.i],cup=j.userData.cup,k=sstep(.1,1.2,T);v1.set(0,.37,-.15);v2.set(-5.6+o.i*5.6-.75-s.S.position.x,TABLE-.05,-9.92-s.S.position.z);s.car.position.lerpVectors(v1,v2,k);
-    // The brewer lifts off, the carafe slides out from under it, then the brewer settles on the scale
-    s.car.position.y+=2.6*(k<.5?sstep(.14,.5,k):Math.sin(k*Math.PI));s.drip.position.y=1.9+.75*sstep(0,.22,T)-2.2*sstep(.75,1.25,T);s.hd.rotation.y=-.5-2.14*k;
-    const pour=sstep(1.2,1.55,T)*(1-sstep(2.35,2.7,T));s.car.position.y+=pour*1.8;s.car.position.x+=pour*.15;s.car.rotation.z=-pour*1.05;const left=s.g.out*(1-.45*sstep(1.5,2.4,T));s.tip(pour*1.05,left);if(pour<.01)s.setBrew(left);if(T>1.6)cup.userData.coffee.visible=true;
-    // A thin ribbon of coffee from the lip into the cup
-    if(pour>.8&&T<2.45){v2.set(.55,1.47,0);v1.setFromMatrixPosition(cup.matrixWorld);s.car.updateWorldMatrix(true,false);v2.applyMatrix4(s.car.matrixWorld);ribbon.visible=true;const h=v2.y-v1.y-.15;ribbon.position.set(v2.x,v2.y-h/2,v2.z);ribbon.scale.set(1+.15*Math.sin(t*31),h,1)}else ribbon.visible=false;
-    if(T>2.7&&!o.sipped){o.sipped=true;j.userData.act='sip';j.userData.at=0;snd.clink()}
-    if(G.cut<=0){G.served++;if(G.served===3)finish(false);else{const n=['done','brew','ready','dosing','empty'].map(k=>stations.findIndex(x=>x.g.step===k)).find(k=>k>=0)??-1;focus(n)}}}
+    grains.userData.forEach((g,i)=>{g.v.y-=22*dt;g.p.addScaledVector(g.v,dt);if(g.p.y<2.3)g.p.y=-50;m4.makeTranslation(g.p.x,g.p.y,g.p.z);grains.setMatrixAt(i,m4)});grains.instanceMatrix.needsUpdate=true;if(T>1.8){dosing.userData.job=null;grains.visible=false;const q=dosing.userData.queue.shift();if(q!==undefined)pourGrounds(q)}}
+  if(G.phase==='serve')serveStep(t,dt);
   people(t,dt);
   if(confetti.visible){confetti.userData.forEach((c,i)=>{c.p.y-=dt*(1.5+(i%7)*.12);c.p.x+=Math.sin(t*1.6+c.s)*dt*.7;if(c.p.y<FLOOR)c.p.y=16;eul.set(t*2.2+c.s,t*1.4+c.s*2,c.s);m4.makeRotationFromEuler(eul).setPosition(c.p);confetti.setMatrixAt(i,m4)});confetti.instanceMatrix.needsUpdate=true}
   puffs.forEach(p=>{const u=p.userData;if(u.life>=1){p.visible=false;return}p.visible=true;u.life+=dt*.5;p.position.y+=u.up*dt;p.position.x+=u.dx*dt+Math.sin(t+u.life*5)*.002;p.scale.setScalar(u.s*(.5+u.life*1.6));p.material.opacity=u.a*Math.sin(Math.PI*Math.min(1,u.life))});
   propClock.userData.draw(fmt(G.clock),(c,w,h)=>{c.fillStyle='#0c0908';c.fillRect(0,0,w,h);c.fillStyle=G.clock<60?'#ff7d5c':'#ffd79a';c.font='600 142px Inter, sans-serif';c.textAlign='center';c.fillText(fmt(G.clock),w/2,148)})}
 function face(p,t,dt,lx,ly){const u=p.userData;if(!u.face)return;u.nextBlink-=dt;u.face.talk(u.talks?Math.abs(Math.sin(t*9.5)*Math.sin(t*6.1+1))*.9+.1:0);u.face.mood(u.mood??'');if(u.nextBlink<-.16)u.nextBlink=2+Math.random()*3.5;u.face.rest(!!u.savour);u.face.blink(u.nextBlink<0?Math.sin(-u.nextBlink/.16*Math.PI):0);u.hx=(u.hx??0)+(lx-(u.hx??0))*Math.min(1,dt*3.5);u.hy=(u.hy??0)+(ly-(u.hy??0))*Math.min(1,dt*3.5);u.head.rotation.set(u.hy+Math.sin(t*.8+u.seed)*.02,u.hx,Math.sin(t*.55+u.seed*2)*.025);u.face.look(clamp((lx-u.hx)*.8,-.4,.4),clamp(-(ly-u.hy)*.6,-.3,.3))}
 function people(t,dt){G.talkFor=Math.max(0,(G.talkFor??0)-dt);const won=G.phase==='score'&&G.result?.total>=(G.round===2?84:68);
-  if(G.phase==='opening'){opening(t,dt);crowdStep(t,won);return}
-  CAST().forEach((j,i)=>{const g=stations[i]?.g,u=j.userData,[L,R]=u.arms,s=u.seed;u.at=(u.at??0)+dt;const br=Math.sin(t*1.3+s)*.025;j.position.y=1.75+br;let lx=Math.sin(t*.23+s)*.12-j.position.x*.02,ly=.04;const writing=u.act==='write'&&Math.sin(t*.31+s*3)>-.1;if(writing)ly=.25,lx=-.1;
+    CAST().forEach((j,i)=>{const g=stations[i]?.g,u=j.userData,[L,R]=u.arms,s=u.seed;u.at=(u.at??0)+dt;const br=Math.sin(t*1.3+s)*.025;j.position.y=1.75+br;let lx=Math.sin(t*.23+s)*.12-j.position.x*.02,ly=.04;const writing=u.act==='write'&&(G.phase==='serve'&&G.job.i===3||Math.sin(t*.31+s*3)>-.1);if(writing)ly=.25,lx=-.1;
     // While coffee is being served, both hands move back to give the carafe room
-    const serving=G.cut>0&&G.job.i===i&&G.job.t<2.9;u.back=(u.back??0)+((serving?1:0)-(u.back??0))*Math.min(1,dt*9);const bk=u.back;u.side=(u.side??0)+((g?.step==='served'?1:0)-(u.side??0))*Math.min(1,dt*9);
+    const serving=G.phase==='serve'&&G.job.i===i;u.back=(u.back??0)+((serving?1:0)-(u.back??0))*Math.min(1,dt*9);const bk=u.back;u.side=(u.side??0)+((g?.step==='served'?1:0)-(u.side??0))*Math.min(1,dt*9);
     L.reach(v1.set(-1.25-.42*u.side,-3.02-br,2.3-.22*u.side),1.2,v2.set(.35,.5,.8));
     const w=writing&&!serving?1:0,px=.15+w*Math.sin(t*9+s)*.05+Math.sin(t*1.1+s)*.18*w+.75*bk,py=-2.52+w*Math.sin(t*13)*.02,sip=u.act==='sip',T=u.at;R.hand.visible=!sip;if(u.grip)u.grip.visible=sip;
     if(sip){const k=sstep(.42,.98,T)*(1-sstep(2.15,2.85,T)),cup=u.cup,home=u.home,o=table.T.position;ly=.04-.1*k;lx=0;
@@ -833,7 +848,7 @@ function crowdStep(t,won){
 /* ---------- START ---------- */
 renderer.shadowMap.autoUpdate=false;let last=0,acc=0,frames=0,hudT=0;function loop(ms){const t=ms/1000,dt=Math.min(.05,t-last||.016);acc+=t-last;last=t;if(frames++%2===0)renderer.shadowMap.needsUpdate=true;for(let i=0;i<(G.fast||1);i++)animate(t+i*dt,dt);if((hudT+=dt)>.08){hudT=0;hud()}draw(t,dt);
   if(acc>2){const fps=frames/acc;G.fps=fps;acc=frames=0;if(!document.hidden&&!G.lock){if(fps<42&&PR>.8){PR=Math.max(.8,PR*.85);resize()}}}requestAnimationFrame(loop)}
-window.brewGame={G,cam,CAST,JET,get mc(){return mc},get hero(){return hero},score,showOpening,endOpening,cutTo,get headJudge(){return headJudge},crowd,judges,stations,focus,dose,startPour,endPour,serve,begin,showSetup,showCalibrate,showIntro,finish,renderer,view,goal};
+window.brewGame={G,cam,CAST,JET,get mc(){return mc},get hero(){return hero},score,cutTo,get headJudge(){return headJudge},crowd,judges,stations,focus,dose,startPour,endPour,serveAll,setRecipe,RECIPES,begin,showSetup,showCalibrate,showIntro,finish,renderer,view,goal};
 build().then(()=>{showIntro();view.pos.set(5,6.8,1.5);view.look.copy(goal.look);requestAnimationFrame(loop);$('load').style.opacity=0;setTimeout(()=>{$('load').remove();document.title=document.title},900);window.ready=true}).catch(e=>{console.error(e);$('load').innerHTML='<div><b>The stage didn’t load</b><p>This game needs WebGL 2. Try a newer browser, or <a style="color:inherit" href="../">go back to the site</a>.</p></div>'});
 
 </script>
